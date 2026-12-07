@@ -1,13 +1,9 @@
 import React, { useState, useRef } from 'react';
-import { 
-  Play, 
-  Pause, 
-  Volume2, 
-  VolumeX, 
-  Sparkles, 
-  Film, 
-  Image as ImageIcon, 
-  Layers, 
+import {
+  Play,
+  Film,
+  Image as ImageIcon,
+  Layers,
   X,
   Maximize2,
   ExternalLink
@@ -19,62 +15,45 @@ import { AnimationWorkItem } from '../types';
 export const Animation2DGallery: React.FC = () => {
   const [filter, setFilter] = useState<'all' | 'video' | 'photo'>('all');
   const [activeItem, setActiveItem] = useState<AnimationWorkItem | null>(null);
-  const [playingId, setPlayingId] = useState<string | null>(null);
-  const [isMuted, setIsMuted] = useState<boolean>(true);
   const modalVideoRef = useRef<HTMLVideoElement | null>(null);
 
   const videoCount = ANIMATION_2D_GALLERY.filter((i) => i.type === 'video').length;
   const photoCount = ANIMATION_2D_GALLERY.filter((i) => i.type === 'photo').length;
 
-  const items = filter === 'all' 
-    ? ANIMATION_2D_GALLERY 
-    : ANIMATION_2D_GALLERY.filter((i) => i.type === filter);
-
-  const handleTogglePlayModal = () => {
-    if (!modalVideoRef.current) return;
-    if (modalVideoRef.current.paused) {
-      modalVideoRef.current.play();
-    } else {
-      modalVideoRef.current.pause();
-    }
-  };
-
-  const handleToggleMuteModal = () => {
-    if (!modalVideoRef.current) return;
-    modalVideoRef.current.muted = !modalVideoRef.current.muted;
-    setIsMuted(modalVideoRef.current.muted);
-  };
+  const items =
+    filter === 'all'
+      ? ANIMATION_2D_GALLERY
+      : ANIMATION_2D_GALLERY.filter((i) => i.type === filter);
 
   return (
-    <div id="animation-2d-gallery-vault" className="mt-14 mb-8 bg-[#0d0d0d] text-white rounded-3xl p-6 sm:p-8 md:p-10 border border-white/15 shadow-2xl relative overflow-hidden">
+    <div id="animation-2d-gallery-vault" className="mt-12 mb-6 bg-[#0d0d0d] text-white rounded-3xl p-6 sm:p-8 md:p-10 border border-white/15 shadow-2xl relative overflow-hidden">
       {/* Decorative background grid and glow */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-[#F7A928]/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-80 h-80 bg-white/5 rounded-full blur-2xl pointer-events-none" />
 
       {/* Header bar of the dedicated vault */}
       <div className="relative z-10 flex flex-col lg:flex-row lg:items-end justify-between pb-6 mb-8 border-b border-white/10 gap-6">
-        <div>
-          <div className="flex items-center gap-2 text-xs font-mono tracking-widest text-[#F7A928] uppercase mb-2">
-            <span className="inline-block w-2 h-2 rounded-full bg-[#F7A928] animate-pulse" />
-            <span>EXCLUSIVE ARCHIVE // DEDICATED VAULT</span>
-          </div>
-          <h3 className="font-display font-black text-3xl sm:text-4xl md:text-5xl uppercase tracking-tight text-white flex items-center gap-3">
+        <div className="min-w-0">
+          <span className="block text-xs font-mono tracking-widest text-[#F7A928] uppercase mb-2">
+            2D Animation Archive
+          </span>
+          <h3 className="font-display font-black text-3xl sm:text-4xl md:text-5xl uppercase tracking-tight leading-none text-white flex flex-wrap items-center gap-3">
             <span>2D ANIMATION</span>
-            <span className="text-[#F7A928] font-mono text-xl sm:text-2xl font-bold px-2.5 py-0.5 rounded-xs border border-[#F7A928]/30 bg-[#F7A928]/10">
+            <span className="text-[#F7A928] font-mono text-base sm:text-xl font-bold px-2.5 py-1 rounded-xs border border-[#F7A928]/30 bg-[#F7A928]/10">
               STUDIO
             </span>
           </h3>
-          <p className="text-white/70 text-xs sm:text-sm font-mono mt-2 max-w-2xl leading-relaxed">
-            Independent showcase reserved strictly for 2D character rigging, hand-drawn loops, sakuga action cuts, and cel-shaded production art.
+          <p className="text-white/65 text-xs sm:text-sm mt-2.5 max-w-2xl leading-relaxed">
+            Hand-drawn character loops, motion physics studies, and cel-shaded 2D animation cuts.
           </p>
         </div>
 
         {/* Media Type Filter Tabs */}
-        <div className="flex items-center gap-2 bg-white/5 p-1 rounded-full border border-white/10 shrink-0 self-start lg:self-end">
+        <div className="flex flex-wrap items-center gap-1.5 bg-white/5 p-1.5 rounded-2xl border border-white/10 shrink-0 self-start lg:self-end">
           <button
             type="button"
             onClick={() => setFilter('all')}
-            className={`px-3.5 py-1.5 rounded-full text-xs font-mono font-bold transition-all cursor-pointer flex items-center gap-1.5 ${
+            className={`px-3.5 py-1.5 rounded-full text-xs font-mono font-bold transition-all cursor-pointer flex items-center gap-1.5 whitespace-nowrap tabular-nums ${
               filter === 'all'
                 ? 'bg-[#F7A928] text-black shadow-xs'
                 : 'text-white/70 hover:text-white hover:bg-white/10'
@@ -87,7 +66,7 @@ export const Animation2DGallery: React.FC = () => {
           <button
             type="button"
             onClick={() => setFilter('video')}
-            className={`px-3.5 py-1.5 rounded-full text-xs font-mono font-bold transition-all cursor-pointer flex items-center gap-1.5 ${
+            className={`px-3.5 py-1.5 rounded-full text-xs font-mono font-bold transition-all cursor-pointer flex items-center gap-1.5 whitespace-nowrap tabular-nums ${
               filter === 'video'
                 ? 'bg-[#F7A928] text-black shadow-xs'
                 : 'text-white/70 hover:text-white hover:bg-white/10'
@@ -100,7 +79,7 @@ export const Animation2DGallery: React.FC = () => {
           <button
             type="button"
             onClick={() => setFilter('photo')}
-            className={`px-3.5 py-1.5 rounded-full text-xs font-mono font-bold transition-all cursor-pointer flex items-center gap-1.5 ${
+            className={`px-3.5 py-1.5 rounded-full text-xs font-mono font-bold transition-all cursor-pointer flex items-center gap-1.5 whitespace-nowrap tabular-nums ${
               filter === 'photo'
                 ? 'bg-[#F7A928] text-black shadow-xs'
                 : 'text-white/70 hover:text-white hover:bg-white/10'
@@ -246,10 +225,10 @@ export const Animation2DGallery: React.FC = () => {
           >
             {/* Modal Top Bar */}
             <div className="flex items-center justify-between px-6 py-4 border-b border-white/10 bg-[#161616]">
-              <div className="flex items-center gap-2 text-xs font-mono">
-                <span className="text-[#F7A928] font-bold">2D ANIMATION ARCHIVE</span>
-                <span className="text-white/30">//</span>
-                <span className="text-white/80 uppercase font-bold">{activeItem.tag}</span>
+              <div className="flex items-center gap-2 text-xs font-mono min-w-0">
+                <span className="text-[#F7A928] font-bold uppercase shrink-0">2D Animation</span>
+                <span className="text-white/30" aria-hidden="true">·</span>
+                <span className="text-white/80 uppercase font-bold truncate">{activeItem.tag}</span>
               </div>
               <button
                 type="button"

@@ -189,16 +189,5 @@ export const SKETCH_GALLERY_ITEMS: SketchItem[] = [
     description: 'Fabric folds and cloth motion.',
     aspect: 'portrait',
     tags: ['Drapery', 'Pencil']
-  },
-  {
-    id: 'sketch-analog-08',
-    title: 'Botanical Ink',
-    category: 'Ink & Concept',
-    medium: 'Dip Pen & Ink',
-    year: '2024',
-    imageUrl: '/images/sketches/sketch_analog_study_08.jpg',
-    description: 'Freehand botanical ink contours.',
-    aspect: 'portrait',
-    tags: ['Botanical', 'Ink']
   }
 ];

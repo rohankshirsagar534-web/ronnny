@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import {
   Play,
   Layers,
@@ -24,6 +24,10 @@ type ShowreelFilter =
   | 'CANVA'
   | 'AI REELS';
 
+interface GraphicDesignShowreelProps {
+  initialFilter?: ShowreelFilter;
+}
+
 const SHOWREEL_TABS: { id: ShowreelFilter; label: string; icon: React.FC<{ size?: number }> }[] = [
   { id: 'ALL', label: 'ALL', icon: Layers },
   { id: 'MOTION DESIGNING', label: 'MOTION DESIGNING', icon: Film },
@@ -33,11 +37,17 @@ const SHOWREEL_TABS: { id: ShowreelFilter; label: string; icon: React.FC<{ size?
   { id: 'AI REELS', label: 'AI REELS', icon: Sparkles },
 ];
 
-export const GraphicDesignShowreel: React.FC = () => {
-  const [filter, setFilter] = useState<ShowreelFilter>('ALL');
+export const GraphicDesignShowreel: React.FC<GraphicDesignShowreelProps> = ({
+  initialFilter = 'ALL',
+}) => {
+  const [filter, setFilter] = useState<ShowreelFilter>(initialFilter);
   const [activeReel, setActiveReel] = useState<GraphicDesignReel | null>(null);
   const [isModalMuted, setIsModalMuted] = useState<boolean>(false);
   const modalVideoRef = useRef<HTMLVideoElement | null>(null);
+
+  useEffect(() => {
+    setFilter(initialFilter);
+  }, [initialFilter]);
 
   const items =
     filter === 'ALL'
@@ -65,7 +75,7 @@ export const GraphicDesignShowreel: React.FC = () => {
   return (
     <div
       id="graphic-design-showreel"
-      className="mt-14 mb-8 bg-[#0d0d0d] text-white rounded-3xl p-6 sm:p-8 md:p-10 border border-white/15 shadow-2xl relative overflow-hidden"
+      className="mt-12 mb-6 bg-[#0d0d0d] text-white rounded-3xl p-6 sm:p-8 md:p-10 border border-white/15 shadow-2xl relative overflow-hidden"
     >
       {/* Decorative background glows matching 2D Animation Studio */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-[#F7A928]/10 rounded-full blur-3xl pointer-events-none" />
@@ -73,25 +83,24 @@ export const GraphicDesignShowreel: React.FC = () => {
 
       {/* Header bar of the dedicated Showreels vault */}
       <div className="relative z-10 flex flex-col gap-6 pb-6 mb-8 border-b border-white/10">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-          <div>
-            <div className="flex items-center gap-2 text-xs font-mono tracking-widest text-[#F7A928] uppercase mb-2">
-              <span className="inline-block w-2 h-2 rounded-full bg-[#F7A928] animate-pulse" />
-              <span>EXCLUSIVE ARCHIVE // ALL-IN-ONE REEL VAULT</span>
-            </div>
-            <h3 className="font-display font-black text-3xl sm:text-4xl md:text-5xl uppercase tracking-tight text-white flex flex-wrap items-center gap-3">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+          <div className="min-w-0">
+            <span className="block text-xs font-mono tracking-widest text-[#F7A928] uppercase mb-2">
+              Vertical Reel Archive
+            </span>
+            <h3 className="font-display font-black text-3xl sm:text-4xl md:text-5xl uppercase tracking-tight leading-none text-white flex flex-wrap items-center gap-3">
               <span>SHOWREELS</span>
-              <span className="text-[#F7A928] font-mono text-xl sm:text-2xl font-bold px-2.5 py-0.5 rounded-xs border border-[#F7A928]/30 bg-[#F7A928]/10">
+              <span className="text-[#F7A928] font-mono text-base sm:text-xl font-bold px-2.5 py-1 rounded-xs border border-[#F7A928]/30 bg-[#F7A928]/10">
                 VAULT
               </span>
             </h3>
-            <p className="text-white/70 text-xs sm:text-sm font-mono mt-2 max-w-2xl leading-relaxed">
-              Dedicated vertical showcase combining Motion Designing, Client campaigns, Graphic visuals, Canva animations, and AI Reels in one unified studio space.
+            <p className="text-white/65 text-xs sm:text-sm mt-2.5 max-w-2xl leading-relaxed">
+              Motion design, client campaigns, graphic visuals, Canva edits, and AI reels in one vertical showcase.
             </p>
           </div>
 
-          <div className="text-[11px] font-mono text-white/50 uppercase tracking-wider shrink-0">
-            <span className="text-[#F7A928] font-bold">{items.length}</span> / {GRAPHIC_DESIGN_REELS.length} REELS // HOVER TO PREVIEW • CLICK FOR AUDIO
+          <div className="text-xs font-mono text-white/50 uppercase tracking-wider shrink-0 tabular-nums">
+            <span className="text-[#F7A928] font-bold">{items.length}</span> / {GRAPHIC_DESIGN_REELS.length} Reels
           </div>
         </div>
 
@@ -206,8 +215,8 @@ export const GraphicDesignShowreel: React.FC = () => {
                 }}
               >
                 <div>
-                  <div className="font-mono text-[10px] text-[#F7A928] uppercase tracking-wider mb-1">
-                    {reel.category || 'SHOWREEL'} // {reel.year || '2026'}
+                  <div className="font-mono text-[10px] text-[#F7A928] uppercase tracking-wider mb-1 tabular-nums">
+                    {reel.category || 'SHOWREEL'} · {reel.year || '2026'}
                   </div>
                   <h4 className="font-display font-bold text-sm uppercase text-white group-hover:text-[#F7A928] transition-colors leading-tight line-clamp-1">
                     {reel.title}
@@ -252,11 +261,11 @@ export const GraphicDesignShowreel: React.FC = () => {
           >
             {/* Modal Top Bar */}
             <div className="flex items-center justify-between px-6 py-4 border-b border-white/10 bg-[#161616]">
-              <div className="flex items-center gap-2 text-xs font-mono">
-                <span className="text-[#F7A928] font-bold">SHOWREELS ARCHIVE</span>
-                <span className="text-white/30">//</span>
-                <span className="text-white/80 uppercase font-bold">
-                  {activeReel.category || 'REEL'}
+              <div className="flex items-center gap-2 text-xs font-mono min-w-0">
+                <span className="text-[#F7A928] font-bold uppercase shrink-0">Showreels</span>
+                <span className="text-white/30" aria-hidden="true">·</span>
+                <span className="text-white/80 uppercase font-bold truncate">
+                  {activeReel.category || 'Reel'}
                 </span>
               </div>
               <div className="flex items-center gap-2">

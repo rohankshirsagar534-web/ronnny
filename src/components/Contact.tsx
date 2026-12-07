@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
-import { ArrowUpRight, Mail, CheckCircle2, AlertCircle, Copy, ExternalLink, Send } from 'lucide-react';
+import { ArrowUpRight, CheckCircle2, AlertCircle, Copy, ExternalLink, Instagram } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 
 export const Contact: React.FC = () => {
   const [formData, setFormData] = useState({
     name: '',
     email: '',
-    projectType: 'Video Editing',
+    projectType: 'Video Editing & Post',
     message: '',
   });
 
@@ -16,11 +16,13 @@ export const Contact: React.FC = () => {
 
   const projectOptions = [
     'Video Editing & Post',
+    'Social Media Handling',
     'VFX & Compositing',
-    'Motion Graphics / Title Design',
-    '3D Environment & Worldbuilding',
-    'UI/UX & Web Experience',
-    'Creative Direction / Other',
+    'Motion Graphics & Titles',
+    '3D Environment & Modeling',
+    'UI/UX & Web Design',
+    'AR VR Labs',
+    'Creative Direction',
   ];
 
   const handleCopyEmail = () => {
@@ -32,7 +34,6 @@ export const Contact: React.FC = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
 
-    // Basic Validation
     if (!formData.name.trim()) {
       setStatus('error');
       setErrorMessage('Please enter your name.');
@@ -52,16 +53,13 @@ export const Contact: React.FC = () => {
     setStatus('loading');
     setErrorMessage('');
 
-    // Simulate reliable packaging and generate client mailto trigger fallback
     setTimeout(() => {
       const subject = encodeURIComponent(`Inquiry from ${formData.name}: ${formData.projectType}`);
       const body = encodeURIComponent(
         `Hi Rohan,\n\nName: ${formData.name}\nEmail: ${formData.email}\nProject Type: ${formData.projectType}\n\nMessage:\n${formData.message}\n\n---\nSent via Portfolio Contact Form`
       );
 
-      // Open email client
       window.location.href = `mailto:${PERSONAL_INFO.email}?subject=${subject}&body=${body}`;
-
       setStatus('success');
     }, 600);
   };
@@ -72,56 +70,50 @@ export const Contact: React.FC = () => {
       className="py-20 sm:py-28 bg-[#050505] text-white relative overflow-hidden film-grain-dark border-t border-white/15"
     >
       <div className="max-w-[1440px] mx-auto px-5 sm:px-8 md:px-12">
-        
-        {/* Section Tag */}
-        <div className="flex items-center gap-2 text-xs font-mono tracking-widest text-[#F7A928] uppercase mb-4">
-          <span className="font-bold">[ 07 ]</span>
-          <span>INITIATE COLLABORATION</span>
+        {/* Section Index */}
+        <div className="flex items-center gap-2.5 text-xs font-mono tracking-widest text-white/60 uppercase mb-6">
+          <span className="text-[#F7A928] font-bold tabular-nums">07</span>
+          <span className="text-white/30" aria-hidden="true">·</span>
+          <span>Start a Project</span>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-          
-          {/* LEFT: Large CTA Headline & Direct Contact Channels */}
-          <div className="lg:col-span-6 flex flex-col justify-between">
+          {/* LEFT: CTA Headline & Direct Contact */}
+          <div className="lg:col-span-6 flex flex-col justify-between min-w-0">
             <div>
               <h2
                 id="contact-main-heading"
-                className="font-display font-black text-5xl sm:text-7xl md:text-8xl tracking-tight uppercase leading-[0.88] text-white mb-6"
+                className="font-display font-black text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-tight uppercase leading-[0.95] text-white mb-5 text-balance"
               >
-                LET'S<br />
-                MAKE<br />
-                <span
-                  style={{ fontFamily: 'Georgia', fontSize: '64px' }}
-                  className="text-[#F7A928]"
-                >
-                  SOMETHING.
-                </span>
+                LET&apos;S
+                <br />
+                <span className="text-[#F7A928]">CREATE.</span>
               </h2>
 
-              <p className="text-base sm:text-lg text-white/75 font-normal leading-relaxed max-w-lg mb-10">
-                Have an idea, project or visual story in mind? Whether you need a high-impact narrative edit, invisible VFX compositing, or a complete motion identity, let's build it together.
+              <p className="text-sm sm:text-base md:text-lg text-white/75 font-normal leading-relaxed max-w-lg mb-9">
+                Have a film, VFX sequence, motion identity, or web experience in mind? Share your brief and let&apos;s bring it to life.
               </p>
 
-              {/* Direct Email Card with One-Click Copy */}
-              <div className="p-6 rounded-2xl bg-white/5 border border-white/10 mb-8 max-w-md">
-                <div className="flex items-center justify-between mb-2">
+              {/* Direct Email Card */}
+              <div className="p-6 rounded-2xl bg-white/[0.04] border border-white/10 mb-8 max-w-md">
+                <div className="flex items-center justify-between gap-2 mb-2">
                   <span className="font-mono text-xs text-[#F7A928] uppercase font-bold tracking-wider">
-                    DIRECT EMAIL
+                    Direct Email
                   </span>
                   <button
                     type="button"
                     onClick={handleCopyEmail}
-                    className="flex items-center gap-1.5 text-xs font-mono text-white/60 hover:text-[#F7A928] transition-colors"
+                    className="flex items-center gap-1.5 text-xs font-mono text-white/65 hover:text-[#F7A928] transition-colors cursor-pointer"
                   >
                     {copiedEmail ? (
                       <>
                         <CheckCircle2 size={13} className="text-[#F7A928]" />
-                        <span className="text-[#F7A928]">COPIED</span>
+                        <span className="text-[#F7A928]">Copied</span>
                       </>
                     ) : (
                       <>
                         <Copy size={13} />
-                        <span>COPY</span>
+                        <span>Copy</span>
                       </>
                     )}
                   </button>
@@ -129,23 +121,22 @@ export const Contact: React.FC = () => {
 
                 <a
                   href={`mailto:${PERSONAL_INFO.email}`}
-                  className="font-display font-bold text-lg sm:text-xl text-white hover:text-[#F7A928] transition-colors break-all"
+                  className="font-display font-bold text-base sm:text-lg text-white hover:text-[#F7A928] transition-colors break-all block"
                 >
                   {PERSONAL_INFO.email}
                 </a>
 
-                <div className="mt-3 flex items-center gap-2 text-xs font-mono text-white/50">
-                  <span className="w-2 h-2 rounded-full bg-[#F7A928]"></span>
-                  <span>Average response time: &lt; 24 hours</span>
-                </div>
+                <p className="mt-2.5 text-xs font-mono text-white/50">
+                  Typical response within 24 hours
+                </p>
               </div>
 
-              {/* Social Channels List */}
-              <div className="space-y-3">
+              {/* Social Links */}
+              <div className="space-y-3 mb-8">
                 <span className="block font-mono text-xs uppercase tracking-wider text-white/50">
-                  DIGITAL PRESENCE &amp; PROFILES
+                  Connect Online
                 </span>
-                <div className="grid grid-cols-2 gap-2 max-w-md">
+                <div className="grid grid-cols-2 gap-2.5 max-w-md">
                   {PERSONAL_INFO.socials.map((social) => (
                     <a
                       key={social.name}
@@ -153,66 +144,97 @@ export const Contact: React.FC = () => {
                       href={social.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group p-3 rounded-xl bg-white/5 border border-white/10 hover:border-[#F7A928] hover:bg-white/10 transition-all flex items-center justify-between text-xs font-mono"
+                      className="group p-3.5 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#F7A928] hover:bg-white/[0.08] transition-all flex items-center justify-between text-xs font-mono"
                     >
-                      <span className="text-white font-medium group-hover:text-[#F7A928]">
+                      <span className="text-white font-medium group-hover:text-[#F7A928] truncate">
                         {social.name}
                       </span>
                       <ExternalLink
                         size={14}
-                        className="text-white/40 group-hover:text-[#F7A928] transition-colors"
+                        className="text-white/40 group-hover:text-[#F7A928] transition-colors shrink-0"
                       />
                     </a>
                   ))}
                 </div>
               </div>
+
+              {/* Social Media Handling */}
+              <div className="space-y-3">
+                <span className="block font-mono text-xs uppercase tracking-wider text-white/50">
+                  Social Media Handling
+                </span>
+                <a
+                  id="contact-social-media-handling-beathawks"
+                  href="https://www.instagram.com/beathawksofficial/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group p-5 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-[#F7A928] hover:bg-white/[0.07] transition-all max-w-md flex items-center justify-between gap-4"
+                >
+                  <div className="flex items-center gap-3.5 min-w-0">
+                    <div className="w-11 h-11 rounded-xl bg-[#F7A928]/15 border border-[#F7A928]/30 text-[#F7A928] flex items-center justify-center shrink-0 group-hover:bg-[#F7A928] group-hover:text-black transition-colors">
+                      <Instagram size={20} />
+                    </div>
+                    <div className="min-w-0">
+                      <span className="block font-mono text-[11px] text-[#F7A928] font-semibold">
+                        Managed Instagram Handle
+                      </span>
+                      <span className="block font-display font-bold text-base text-white group-hover:text-[#F7A928] transition-colors truncate mt-0.5">
+                        @beathawksofficial
+                      </span>
+                      <span className="block text-xs text-white/55 truncate mt-0.5">
+                        Content direction, reels &amp; page management
+                      </span>
+                    </div>
+                  </div>
+                  <div className="w-9 h-9 rounded-full bg-white/10 text-white group-hover:bg-[#F7A928] group-hover:text-black flex items-center justify-center transition-all group-hover:rotate-45 shrink-0">
+                    <ArrowUpRight size={16} />
+                  </div>
+                </a>
+              </div>
             </div>
           </div>
 
-          {/* RIGHT: Production Contact Form */}
+          {/* RIGHT: Project Inquiry Form */}
           <div className="lg:col-span-6">
-            <div className="p-7 sm:p-10 rounded-3xl bg-[#0e0e0e] border border-white/15 shadow-2xl relative">
-              
-              <div className="flex items-center justify-between pb-6 mb-6 border-b border-white/10 font-mono text-xs">
+            <div className="p-6 sm:p-9 rounded-3xl bg-[#0e0e0e] border border-white/15 shadow-2xl relative">
+              <div className="flex items-center justify-between gap-2 pb-5 mb-6 border-b border-white/10 font-mono text-xs">
                 <span className="text-white font-bold tracking-wider uppercase">
-                  PROJECT SPECIFICATION FORM
+                  Project Inquiry
                 </span>
-                <span className="text-[#F7A928]">NEW INQUIRY</span>
+                <span className="text-[#F7A928] uppercase shrink-0">Direct Brief</span>
               </div>
 
               {status === 'success' ? (
                 <div className="py-12 flex flex-col items-center text-center space-y-4 animate-in fade-in">
-                  <div className="w-16 h-16 rounded-full bg-[#F7A928] text-black flex items-center justify-center shadow-lg">
-                    <CheckCircle2 size={32} />
+                  <div className="w-14 h-14 rounded-full bg-[#F7A928] text-black flex items-center justify-center shadow-lg">
+                    <CheckCircle2 size={28} />
                   </div>
                   <h3 className="font-display font-black text-2xl uppercase tracking-tight text-white">
-                    MESSAGE INITIATED!
+                    Message Ready
                   </h3>
                   <p className="text-sm text-white/70 max-w-sm leading-relaxed">
-                    Your inquiry details have been packaged and your default email client should open. You can also write directly to{' '}
-                    <span className="text-[#F7A928]">{PERSONAL_INFO.email}</span>.
+                    Your email client should open with your project brief. You can also write directly to{' '}
+                    <span className="text-[#F7A928] break-all">{PERSONAL_INFO.email}</span>.
                   </p>
                   <button
                     type="button"
                     onClick={() => {
                       setStatus('idle');
-                      setFormData({ name: '', email: '', projectType: 'Video Editing', message: '' });
+                      setFormData({ name: '', email: '', projectType: 'Video Editing & Post', message: '' });
                     }}
-                    className="mt-4 px-6 py-2.5 rounded-xs bg-white/10 text-xs font-mono font-bold uppercase tracking-wider text-white hover:bg-white/20 transition-colors"
+                    className="mt-4 px-5 py-2.5 rounded-lg bg-white/10 text-xs font-mono font-bold uppercase tracking-wider text-white hover:bg-white/20 transition-colors cursor-pointer"
                   >
-                    SEND ANOTHER INQUIRY
+                    Send Another Inquiry
                   </button>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit} className="space-y-6">
-                  
-                  {/* Name Field */}
+                <form onSubmit={handleSubmit} className="space-y-5">
                   <div>
                     <label
                       htmlFor="contact-name"
                       className="block font-mono text-xs uppercase tracking-wider text-white/70 mb-2"
                     >
-                      YOUR NAME *
+                      Your Name *
                     </label>
                     <input
                       id="contact-name"
@@ -220,18 +242,17 @@ export const Contact: React.FC = () => {
                       required
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      placeholder="e.g. Alex Morgan"
-                      className="w-full px-4 py-3.5 rounded-xl bg-white/5 border border-white/15 text-white placeholder-white/30 text-sm focus:outline-hidden focus:border-[#F7A928] focus:ring-1 focus:ring-[#F7A928] transition-all"
+                      placeholder="Alex Morgan"
+                      className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-white/30 text-sm focus:outline-hidden focus:border-[#F7A928] focus:ring-1 focus:ring-[#F7A928] transition-all"
                     />
                   </div>
 
-                  {/* Email Field */}
                   <div>
                     <label
                       htmlFor="contact-email"
                       className="block font-mono text-xs uppercase tracking-wider text-white/70 mb-2"
                     >
-                      EMAIL ADDRESS *
+                      Email Address *
                     </label>
                     <input
                       id="contact-email"
@@ -239,24 +260,23 @@ export const Contact: React.FC = () => {
                       required
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      placeholder="e.g. alex@studio.com"
-                      className="w-full px-4 py-3.5 rounded-xl bg-white/5 border border-white/15 text-white placeholder-white/30 text-sm focus:outline-hidden focus:border-[#F7A928] focus:ring-1 focus:ring-[#F7A928] transition-all"
+                      placeholder="alex@studio.com"
+                      className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-white/30 text-sm focus:outline-hidden focus:border-[#F7A928] focus:ring-1 focus:ring-[#F7A928] transition-all"
                     />
                   </div>
 
-                  {/* Project Type Dropdown */}
                   <div>
                     <label
                       htmlFor="contact-project-type"
                       className="block font-mono text-xs uppercase tracking-wider text-white/70 mb-2"
                     >
-                      PROJECT TYPE
+                      Project Type
                     </label>
                     <select
                       id="contact-project-type"
                       value={formData.projectType}
                       onChange={(e) => setFormData({ ...formData, projectType: e.target.value })}
-                      className="w-full px-4 py-3.5 rounded-xl bg-[#161616] border border-white/15 text-white text-sm focus:outline-hidden focus:border-[#F7A928] focus:ring-1 focus:ring-[#F7A928] transition-all cursor-pointer"
+                      className="w-full px-4 py-3 rounded-xl bg-[#161616] border border-white/15 text-white text-sm focus:outline-hidden focus:border-[#F7A928] focus:ring-1 focus:ring-[#F7A928] transition-all cursor-pointer"
                     >
                       {projectOptions.map((opt) => (
                         <option key={opt} value={opt} className="bg-[#161616] text-white">
@@ -266,13 +286,12 @@ export const Contact: React.FC = () => {
                     </select>
                   </div>
 
-                  {/* Message Field */}
                   <div>
                     <label
                       htmlFor="contact-message"
                       className="block font-mono text-xs uppercase tracking-wider text-white/70 mb-2"
                     >
-                      MESSAGE / PROJECT BRIEF *
+                      Project Brief *
                     </label>
                     <textarea
                       id="contact-message"
@@ -280,12 +299,11 @@ export const Contact: React.FC = () => {
                       rows={4}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      placeholder="Tell me about your timeline, deliverables, concept or visual aspirations..."
-                      className="w-full px-4 py-3.5 rounded-xl bg-white/5 border border-white/15 text-white placeholder-white/30 text-sm focus:outline-hidden focus:border-[#F7A928] focus:ring-1 focus:ring-[#F7A928] transition-all resize-none"
-                    ></textarea>
+                      placeholder="Share your timeline, deliverables, and visual goals..."
+                      className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-white/30 text-sm focus:outline-hidden focus:border-[#F7A928] focus:ring-1 focus:ring-[#F7A928] transition-all resize-none"
+                    />
                   </div>
 
-                  {/* Error Notification Banner */}
                   {status === 'error' && (
                     <div className="p-3.5 rounded-xl bg-red-950/60 border border-red-500/50 flex items-center gap-2.5 text-xs text-red-200">
                       <AlertCircle size={16} className="text-red-400 shrink-0" />
@@ -293,35 +311,30 @@ export const Contact: React.FC = () => {
                     </div>
                   )}
 
-                  {/* Submit Button */}
                   <button
                     id="contact-submit-btn"
                     type="submit"
                     disabled={status === 'loading'}
-                    className="w-full py-4 px-6 rounded-xl bg-[#F7A928] hover:bg-white text-black font-display font-extrabold text-xs sm:text-sm tracking-wider uppercase transition-all duration-300 flex items-center justify-center gap-3 shadow-lg disabled:opacity-50 cursor-pointer"
+                    className="w-full py-3.5 px-6 rounded-xl bg-[#F7A928] hover:bg-white text-black font-display font-extrabold text-xs sm:text-sm tracking-wider uppercase transition-all duration-200 flex items-center justify-center gap-2.5 shadow-lg disabled:opacity-50 cursor-pointer"
                   >
                     {status === 'loading' ? (
-                      <span>PREPARING MESSAGE...</span>
+                      <span>Preparing Message...</span>
                     ) : (
                       <>
-                        <span>SEND MESSAGE</span>
-                        <ArrowUpRight size={18} />
+                        <span>Send Message</span>
+                        <ArrowUpRight size={17} />
                       </>
                     )}
                   </button>
 
-                  <p className="text-[11px] font-mono text-center text-white/40">
-                    DIRECT DISPATCH TO ROHANKSHIRSAGAR534@GMAIL.COM
+                  <p className="text-[11px] font-mono text-center text-white/40 break-all">
+                    Direct inquiry to {PERSONAL_INFO.email}
                   </p>
-
                 </form>
               )}
-
             </div>
           </div>
-
         </div>
-
       </div>
     </section>
   );

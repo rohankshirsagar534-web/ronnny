@@ -3,7 +3,7 @@ import { WebExperienceItem } from '../types';
 export const WEB_EXPERIENCE_ITEMS: WebExperienceItem[] = [
   {
     id: 'web-item-01',
-    title: 'Interactive Web Prototype Reel // Screen Recording 01',
+    title: 'Web Prototype Reel',
     type: 'video',
     mediaUrl: '/videos/web_interaction_recording_01.mp4',
     posterUrl: '/images/web-experience/ui_screen_08_full_page.png',
@@ -17,7 +17,7 @@ export const WEB_EXPERIENCE_ITEMS: WebExperienceItem[] = [
   },
   {
     id: 'web-item-02',
-    title: 'Passport Dream Boards & Visual Inspiration Reel',
+    title: 'Passport Moodboard',
     type: 'video',
     mediaUrl: '/videos/moodboard_inspiration_reel.mp4',
     posterUrl: '/images/web-experience/ui_screen_02_landing.png',
@@ -31,7 +31,7 @@ export const WEB_EXPERIENCE_ITEMS: WebExperienceItem[] = [
   },
   {
     id: 'web-item-03',
-    title: 'Editorial Interface Walkthrough // Screen Recording 02',
+    title: 'Editorial Walkthrough',
     type: 'video',
     mediaUrl: '/videos/web_interaction_recording_02.mp4',
     posterUrl: '/images/web-experience/ui_screen_03_desktop_view.png',
@@ -45,7 +45,7 @@ export const WEB_EXPERIENCE_ITEMS: WebExperienceItem[] = [
   },
   {
     id: 'web-item-04',
-    title: 'Creative Studio Web Layout // Full Page Design',
+    title: 'Studio Full Layout',
     type: 'image',
     mediaUrl: '/images/web-experience/ui_screen_08_full_page.png',
     savedlyUrl: 'https://savedly.net/f/wkeh5u3f',
@@ -58,7 +58,7 @@ export const WEB_EXPERIENCE_ITEMS: WebExperienceItem[] = [
   },
   {
     id: 'web-item-05',
-    title: 'Studio Showcase & Project Discovery Hub',
+    title: 'Discovery Hub UI',
     type: 'image',
     mediaUrl: '/images/web-experience/ui_screen_03_desktop_view.png',
     savedlyUrl: 'https://savedly.net/f/z88rwyu8',
@@ -71,7 +71,7 @@ export const WEB_EXPERIENCE_ITEMS: WebExperienceItem[] = [
   },
   {
     id: 'web-item-06',
-    title: 'Dashboard Analytics & Media Asset Matrix',
+    title: 'Analytics Matrix',
     type: 'image',
     mediaUrl: '/images/web-experience/ui_screen_01_dashboard.png',
     savedlyUrl: 'https://savedly.net/f/p437va9w',
@@ -83,34 +83,8 @@ export const WEB_EXPERIENCE_ITEMS: WebExperienceItem[] = [
     tags: ['Dashboard', 'Asset Matrix', 'Data Density', 'UX Flow']
   },
   {
-    id: 'web-item-07',
-    title: 'Landing Hero & Brutalist Typography Architecture',
-    type: 'image',
-    mediaUrl: '/images/web-experience/ui_screen_02_landing.png',
-    savedlyUrl: 'https://savedly.net/f/exmcwyys',
-    category: 'Landing Architecture',
-    description: 'Monochrome hero section balancing bold industrial typography against stark negative space and warm amber highlights.',
-    software: ['Figma', 'Illustrator', 'Design Tokens'],
-    year: '2024',
-    aspect: 'wide',
-    tags: ['Landing Page', 'Brutalist', 'Typography', 'Negative Space']
-  },
-  {
-    id: 'web-item-08',
-    title: 'Interactive Flow & Component States Module 01',
-    type: 'image',
-    mediaUrl: '/images/web-experience/ui_screen_04_flow.png',
-    savedlyUrl: 'https://savedly.net/f/ctqpd9mw',
-    category: 'Component Flow',
-    description: 'Micro-interaction design exploring active states, toggle buttons, and visual focus rings for fluid creator navigation.',
-    software: ['Figma Components', 'Auto Layout'],
-    year: '2025',
-    aspect: 'wide',
-    tags: ['Component Flow', 'Micro-interactions', 'States', 'UI Library']
-  },
-  {
     id: 'web-item-10',
-    title: 'Design System Typography & Palette Tokens',
+    title: 'Design Tokens',
     type: 'image',
     mediaUrl: '/images/web-experience/ui_screen_06_components.png',
     savedlyUrl: 'https://savedly.net/f/xdyswrx8',
@@ -122,21 +96,8 @@ export const WEB_EXPERIENCE_ITEMS: WebExperienceItem[] = [
     tags: ['Design Tokens', 'Color Ramp', 'Accessibility', 'Hierarchy']
   },
   {
-    id: 'web-item-11',
-    title: 'Responsive Layout Wireframe & Breakpoints',
-    type: 'image',
-    mediaUrl: '/images/web-experience/ui_screen_07_layout.png',
-    savedlyUrl: 'https://savedly.net/f/5athx4np',
-    category: 'Responsive Wireframe',
-    description: 'Column-span breakpoint mapping from mobile 1-column layouts to desktop 12-column asymmetric grids.',
-    software: ['Figma Responsive Grids', 'CSS Grid'],
-    year: '2025',
-    aspect: 'wide',
-    tags: ['Responsive', 'Breakpoints', '12-Col Grid', 'Wireframe']
-  },
-  {
     id: 'web-item-12',
-    title: 'High-Speed UI Walkthrough // Screen Recording 03',
+    title: 'UI Speed Walkthrough',
     type: 'video',
     mediaUrl: '/videos/web_interaction_recording_03.mp4',
     posterUrl: '/images/web-experience/ui_screen_01_dashboard.png',
@@ -150,7 +111,7 @@ export const WEB_EXPERIENCE_ITEMS: WebExperienceItem[] = [
   },
   {
     id: 'web-item-13',
-    title: 'Visual Concept & Board Moodboard // Cut 02',
+    title: 'Concept Moodboard',
     type: 'video',
     mediaUrl: '/videos/moodboard_inspiration_reel_02.mp4',
     posterUrl: '/images/web-experience/ui_screen_07_layout.png',

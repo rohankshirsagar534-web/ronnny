@@ -4,13 +4,13 @@ export const PERSONAL_INFO = {
   name: 'Rohan Kshirsagar',
   monogram: 'RK',
   role: 'VFX Artist, Video Editor & Visual Designer',
-  shortRole: 'VFX ARTIST / EDITOR / DESIGNER',
+  shortRole: 'VFX Artist · Editor · Designer',
   email: 'rohankshirsagar534@gmail.com',
   availableForWork: true,
-  availabilityText: 'AVAILABLE FOR WORK',
-  location: 'Mumbai / Remote Worldwide',
-  bio: "I'm Rohan Kshirsagar, a multidisciplinary visual creator focused on filmmaking, editing, VFX, motion graphics, design, 3D and digital experiences. Combining modern editorial structure with cinematic rhythm, I turn raw concepts into captivating visual pieces.",
-  heroSubtext: "VFX artist, video editor and visual designer creating cinematic visuals, motion graphics, digital experiences and experimental artwork.",
+  availabilityText: 'Available for Work',
+  location: 'Mumbai · Remote Worldwide',
+  bio: 'Multidisciplinary visual artist specializing in film editing, VFX compositing, motion graphics, 3D, and digital design.',
+  heroSubtext: 'VFX artist, video editor, and visual designer crafting cinematic films, motion graphics, and digital experiences.',
   socials: [
     { name: 'Email', url: 'mailto:rohankshirsagar534@gmail.com', label: 'rohankshirsagar534@gmail.com' },
     { name: 'LinkedIn', url: 'https://www.linkedin.com/in/rohan-kshirsagar-64793b332/', label: 'linkedin.com/in/rohan-kshirsagar-64793b332' },
@@ -18,147 +18,21 @@ export const PERSONAL_INFO = {
     { name: 'GitHub', url: 'https://github.com/rohankshirsagar534-web', label: 'github.com/rohankshirsagar534-web' }
   ],
   stats: [
-    { value: '05+', label: 'CREATIVE DISCIPLINES', detail: 'From editing to VFX, 3D & interface craft' },
-    { value: '20+', label: 'VISUAL PROJECTS', detail: 'Completed edits, animations & digital pieces' },
-    { value: '02+', label: 'YEARS OF CRAFT', detail: 'Focused practical experience and visual R&D' }
+    { value: '05+', label: 'Disciplines', detail: 'Editing, VFX, motion, 3D & UI' },
+    { value: '20+', label: 'Projects', detail: 'Films, reels & digital works' },
+    { value: '02+', label: 'Years Craft', detail: 'Production & visual R&D' }
   ]
 };
 
 export const PROJECTS: Project[] = [
   {
-    id: 'short-ad-film-apex',
-    number: '01',
-    title: 'SHORT AD FILM // APEX SPEED',
-    category: 'SHORT AD FILM',
-    categoryDisplay: 'Short Ad Film / Performance Footwear TVC',
-    year: '2025',
-    description: 'High-octane 30-second commercial spot combining kinetic camera tracking, whip-pan match cuts, heart-thumping sub-bass sound design, and razor-sharp editorial rhythm for a performance footwear launch.',
-    role: 'Commercial Director & Lead Editor',
-    clientOrContext: 'Apex Performance Footwear TVC & Digital Ad Campaign',
-    software: ['Premiere Pro', 'DaVinci Resolve', 'After Effects', 'Logic Pro'],
-    thumbnail: 'https://images.unsplash.com/photo-1517649763962-0c623266ddc0?q=80&w=1200&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1517649763962-0c623266ddc0?q=80&w=1600&auto=format&fit=crop',
-    videoUrl: 'https://cdn.jumpshare.com/preview/vw64keW9QzxrsAm74YyQs_Dthi5alxYlZnuvPy3tAEq_LRC3taoj7CFbgo0TT8e7HRm7REAjDOWkANdLVaXv2DS7jRJUAAIR48_-gQIBfyYGDPk1EGnE7-h4JX7jDLp9Jg6PfL_cIPtxNMFz_CBQaW6yjbN-I2pg_cnoHs_AmgI.mp4',
-    aspectRatio: 'square',
-    featured: true,
-    creativeProcess: [
-      'Engineered a 3-second rapid visual hook opening with macro lace-tightening Foley to stop user scrolling.',
-      'Authored custom velocity curves syncing sprint footfalls to punchy sub-bass 808 transients.',
-      'Conducted a DaVinci Resolve color grade emphasizing high-contrast warm asphalt tones and vibrant neon orange shoe accents.'
-    ],
-    beforeAfter: {
-      labelBefore: 'Raw Flat LOG Footage',
-      labelAfter: 'Final Commercial Color Grade',
-      imageBefore: 'https://images.unsplash.com/photo-1518173946687-a4c8a383392e?q=80&w=1200&auto=format&fit=crop',
-      imageAfter: 'https://images.unsplash.com/photo-1517649763962-0c623266ddc0?q=80&w=1200&auto=format&fit=crop',
-      description: 'Color science transformation from desaturated flat sensor curve to high-impact broadcast commercial master.'
-    },
-    finalResultText: 'High-performing commercial ad film delivering a 3.2x lift in digital campaign click-through and full completion rate.',
-    gallery: [
-      'https://images.unsplash.com/photo-1517649763962-0c623266ddc0?q=80&w=1200&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?q=80&w=1200&auto=format&fit=crop'
-    ]
-  },
-  {
-    id: 'graphic-designing',
-    number: '02',
-    title: 'GRAPHIC DESIGNING',
-    category: 'GRAPHIC DESIGN',
-    categoryDisplay: 'Graphic Design / Characters, Products & Props',
-    year: '2024',
-    description: 'Comprehensive graphic design suite spanning character design sheets, bespoke product packaging identities, and functional props design schematics with Swiss typographic discipline.',
-    role: 'Graphic Designer, Character Concept Artist & Visual Stylist',
-    clientOrContext: 'Commercial Brand, Entertainment & Character Design Commissions',
-    software: ['Photoshop', 'Illustrator', 'Procreate', 'InDesign'],
-    thumbnail: '/images/food_poster_design_poster.jpg',
-    heroImage: '/images/food_poster_design_poster.jpg',
-    videoUrl: '/videos/food_poster_design.mp4',
-    externalUrl: 'https://savedly.net/f/2tg8mu6m',
-    externalUrlLabel: 'SAVEDLY REEL',
-    aspectRatio: 'tall',
-    featured: true,
-    creativeProcess: [
-      'Developed expressive character silhouette studies and multi-angle turnarounds in Procreate and Photoshop.',
-      'Constructed modular 3D product packaging die-lines and bespoke typographic logo lockups in Illustrator.',
-      'Designed technical sci-fi prop sheets with exploded isometric callouts, materials notes, and functional HUD decals.'
-    ],
-    beforeAfter: {
-      labelBefore: 'Initial Rough Thumbnail Sketch',
-      labelAfter: 'Final Vector & Rendered Artwork',
-      imageBefore: 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1200&auto=format&fit=crop',
-      imageAfter: '/images/food_poster_design_poster.jpg',
-      description: 'Progressive transformation from gestural thumbnailing to print-ready vector layout with tactile screenprint textures.'
-    },
-    finalResultText: 'A unified graphic design body of work covering character concept sheets, retail product packaging, and production-ready entertainment prop sheets.',
-    gallery: [
-      '/images/food_poster_design_poster.jpg',
-      'https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?q=80&w=1200&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=1200&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1542744094-24638eff58bb?q=80&w=1200&auto=format&fit=crop'
-    ],
-    designShowcase: [
-      {
-        type: 'CHARACTER DESIGN',
-        title: 'Cyber Ronin Character Sheet',
-        subtitle: 'Turnarounds & Costume Detailing',
-        imageUrl: 'https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?q=80&w=1200&auto=format&fit=crop',
-        description: 'Complete visual development for an episodic protagonist, balancing angular cyberpunk armor plates with traditional flowing textiles.'
-      },
-      {
-        type: 'PRODUCT DESIGN',
-        title: 'Minimalist Modular Packaging',
-        subtitle: 'Structural Box & Bottle Label System',
-        imageUrl: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200&auto=format&fit=crop',
-        description: 'Sustainable luxury cosmetics packaging system with custom typographic lockups, tactile emboss zones, and spot-UV foil varnish.'
-      }
-    ]
-  },
-  {
-    id: 'vfx-experiment',
-    number: '03',
-    title: 'VFX COMPOSITING // NUKE ROTO & TRACKING',
-    category: 'VFX',
-    categoryDisplay: 'VFX / Nuke Compositing, Roto & Planar Tracking',
-    year: '2025',
-    description: 'Professional node-based visual effects compositing in The Foundry Nuke. Planar motion tracking, FrameHold clean plates, multi-layer rotoscoping, edge blur feathering, and grain-matched write outputs.',
-    role: 'Nuke Compositor, Roto & Planar Tracking Artist',
-    clientOrContext: 'VFX Production Pipeline & Feature Compositing Reel',
-    software: ['Nuke', 'Mocha Pro', 'After Effects', 'Silhouette', 'Premiere Pro'],
-    thumbnail: '/images/nuke_vfx_compositing_poster.jpg',
-    heroImage: '/images/nuke_vfx_compositing_poster.jpg',
-    videoUrl: '/videos/nuke_vfx_compositing.mp4',
-    externalUrl: 'https://savedly.net/f/umye7g83',
-    externalUrlLabel: 'WATCH SAVEDLY REEL',
-    aspectRatio: 'wide',
-    featured: true,
-    creativeProcess: [
-      'Constructed a multi-branch node graph in Nuke with dual FrameHold clean plates and planar tracker coordinates.',
-      'Executed precision multi-layer rotoscoping and edge blur passes with custom alpha masks for seamless integration.',
-      'Assembled multi-merge composites with realistic motion blur, grain synthesis, and high-bitrate write outputs.'
-    ],
-    beforeAfter: {
-      labelBefore: 'Nuke Node Graph & Roto/Track Pipes',
-      labelAfter: 'Final Composited Master',
-      imageBefore: '/images/nuke_node_graph.png',
-      imageAfter: '/images/nuke_vfx_compositing_poster.jpg',
-      description: 'The Foundry Nuke node network connecting FrameHold clean plates, RotoPaint channels, Tracker transforms, and final output writes.'
-    },
-    finalResultText: 'Industry-standard VFX compositing shot featuring seamless roto, clean plate patching, robust planar tracking, and photorealistic optical integration.',
-    gallery: [
-      '/images/nuke_vfx_compositing_poster.jpg',
-      '/images/nuke_node_graph.png',
-      '/images/nuke_vfx_compositing_frame14.jpg'
-    ]
-  },
-  {
     id: '3d-world',
     number: '04',
-    title: '3D WORLD',
+    title: '3D World',
     category: '3D',
-    categoryDisplay: '3D / Blender / Environment',
+    categoryDisplay: 'Blender Environment LookDev',
     year: '2024',
-    description: 'Atmospheric hard-surface and organic environment design rendered in Blender Cycles, focusing on volumetric lighting, procedural PBR textures, and cinematic depth-of-field.',
+    description: 'Atmospheric environment rendered in Blender Cycles with volumetric lighting, procedural PBR materials, and cinematic depth.',
     role: '3D Environment Artist',
     clientOrContext: 'Worldbuilding Exploration',
     software: ['Blender 4.0', 'Substance Painter', 'Photoshop'],
@@ -180,11 +54,11 @@ export const PROJECTS: Project[] = [
   {
     id: '3d-character-modeling',
     number: '05',
-    title: '3D CHARACTER MODELING',
+    title: '3D Character Model',
     category: '3D',
-    categoryDisplay: '3D Character / Topology & Turntable',
+    categoryDisplay: 'Topology & 360° Turntable',
     year: '2025',
-    description: 'Stylized 3D character modeling study featuring clean subdivision surface quad topology, anatomical edge loops, deformation-ready joint geometry, and a 360-degree turntable viewport presentation.',
+    description: 'Stylized 3D character built with clean quad topology, anatomical edge loops, and a full 360-degree viewport turntable.',
     role: '3D Character Modeler & Topology Artist',
     clientOrContext: 'Character Concept & 3D Modeling Study',
     software: ['Blender 4.2', 'ZBrush', 'Substance 3D Painter', 'Cycles'],
@@ -218,44 +92,45 @@ export const PROJECTS: Project[] = [
   {
     id: '3d-procedural-monolith',
     number: '06',
-    title: '3D PROCEDURAL SCULPTURE',
+    title: 'Flour Sack Animation',
     category: '3D',
-    categoryDisplay: '3D Generative Simulation & Lighting',
-    year: '2025',
-    description: 'Mathematical kinetic crystal sculpture built entirely through procedural geometry nodes, glass dispersion caustics, and volumetric light shafts rendered in Blender Cycles.',
-    role: 'Technical 3D & Shader Artist',
-    clientOrContext: 'Generative Art & Experimental LookDev',
-    software: ['Blender 4.2', 'Geometry Nodes', 'Cycles', 'After Effects'],
-    thumbnail: 'https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?q=80&w=1200&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?q=80&w=1600&auto=format&fit=crop',
-    aspectRatio: 'square',
+    categoryDisplay: '3D Animation & Studio Lighting',
+    year: '2026',
+    description: '3D character mechanics study showcasing squash-and-stretch anticipation, jump arc timing, and final three-point studio cyclorama lighting.',
+    role: '3D Animator & Lighting Artist',
+    clientOrContext: 'Stage 05 — Final Animation with Lighting',
+    software: ['Maya', 'Blender', 'Arnold / Cycles'],
+    thumbnail: '/images/flour_sack_3d_poster.jpg',
+    heroImage: '/images/flour_sack_3d_poster.jpg',
+    videoUrl: '/assets/aistudio/Stage_05___Final_Animation_with_Lighting2_2b0c9a10.mov',
+    aspectRatio: 'wide',
     featured: true,
     creativeProcess: [
-      'Constructed procedural vector fields to drive fractal surface displacement in real-time.',
-      'Implemented spectral Cauchy dispersion shader reproducing authentic glass prism chromatic aberration.',
-      'Animated camera orbital trajectory with custom focal blur mimicking a 50mm anamorphic prime lens.'
+      'Blocked key jump poses focusing on weight shift, anticipation squash, and expressive mid-air stretch silhouette.',
+      'Polished timing curves and overlapping ear/corner follow-through across a 24fps animation pass.',
+      'Lit the studio cyclorama stage with soft key, cool rim separation, and grounded contact shadows.'
     ],
     beforeAfter: {
-      labelBefore: 'Node Wireframe Matrix',
-      labelAfter: 'Refractive Glass Caustics',
-      imageBefore: 'https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop',
-      imageAfter: 'https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?q=80&w=1200&auto=format&fit=crop',
-      description: 'Mathematical node network generating dynamic surface tessellation and spectral light dispersion.'
+      labelBefore: 'Anticipation & Weight Shift',
+      labelAfter: 'Final Lit Animation Pass',
+      imageBefore: '/images/flour_sack_3d_frame1.jpg',
+      imageAfter: '/images/flour_sack_3d_poster.jpg',
+      description: 'Character weight mechanics and final cyclorama studio lighting pass.'
     },
-    finalResultText: 'Looping procedural 3D sculpture showcasing advanced node workflows and physically based optical simulation.',
+    finalResultText: 'Polished 3D flour sack jump animation combining classical animation principles with clean studio lighting and shadow grounding.',
     gallery: [
-      'https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?q=80&w=1200&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1200&auto=format&fit=crop'
+      '/images/flour_sack_3d_poster.jpg',
+      '/images/flour_sack_3d_frame1.jpg'
     ]
   },
   {
     id: '3d-automotive-concept',
     number: '07',
-    title: '3D JEEP MODEL // OFF-ROAD RIG',
+    title: 'Off-Road Jeep',
     category: '3D',
-    categoryDisplay: '3D Hard-Surface / Jeep 4x4 Model',
+    categoryDisplay: 'Hard-Surface Vehicle Model',
     year: '2024',
-    description: 'High-poly 3D Jeep off-road vehicle modeling study featuring complex quad topology, heavy-duty suspension mechanics, beadlock wheels, and real-time viewport lookdev turntable.',
+    description: 'High-poly 4x4 vehicle study featuring clean SubD topology, detailed suspension mechanics, and viewport lookdev.',
     role: '3D Vehicle Modeler & Rigging Artist',
     clientOrContext: 'Off-Road Automotive & Hard-Surface 3D Study',
     software: ['Blender', 'Maya', 'Substance 3D Painter', 'Unreal Engine 5'],
@@ -286,11 +161,11 @@ export const PROJECTS: Project[] = [
   {
     id: 'digital-experience',
     number: '08',
-    title: 'DIGITAL EXPERIENCE // UI/UX DESIGN & WEB SUITE',
+    title: 'Digital Experience',
     category: 'WEB',
-    categoryDisplay: 'UI/UX / Web Design & Interactive Prototype',
+    categoryDisplay: 'UI/UX & Interactive Prototype',
     year: '2025',
-    description: 'Immersive interactive visual web experience combining brutalist micro-interactions, responsive grid fluidity, and dark editorial aesthetic for digital creators. Includes recorded user flows and design systems.',
+    description: 'Responsive web interface combining smooth micro-interactions, structured editorial grids, and dark studio styling.',
     role: 'UI/UX & Creative Frontend Designer',
     clientOrContext: 'Creative Studio Web Presence & Interactive Architecture',
     software: ['Figma', 'React', 'Tailwind CSS', 'Motion'],
@@ -328,11 +203,11 @@ export const PROJECTS: Project[] = [
   {
     id: 'short-ad-film-lumina',
     number: '09',
-    title: 'SHORT AD FILM // FEVICOL MATRIMONY',
+    title: 'Fevicol Matrimony',
     category: 'SHORT AD FILM',
-    categoryDisplay: 'Short Ad Film / Fevicol Matrimony TVC',
+    categoryDisplay: 'Commercial Ad Film',
     year: '2025',
-    description: 'Iconic, culturally resonant comedic commercial spot for Fevicol Matrimony, crafted with precision comedic timing, seamless editorial rhythm, dynamic audio mixing, and unforgettable visual storytelling.',
+    description: 'Comedic commercial spot crafted with tight dialogue timing, crisp editorial rhythm, and broadcast-grade audio mixing.',
     role: 'Commercial Film Editor & Sound Designer',
     clientOrContext: 'Fevicol Matrimony Commercial Broadcast & Digital Campaign',
     software: ['Premiere Pro', 'DaVinci Resolve', 'Logic Pro', 'Audition'],
@@ -362,152 +237,13 @@ export const PROJECTS: Project[] = [
     ]
   },
   {
-    id: 'short-ad-film-pulse',
-    number: '10',
-    title: 'RADIO SHOW // LIVE BROADCAST & AUDIO PRODUCTION',
-    category: 'SHORT AD FILM',
-    categoryDisplay: 'Radio Show / Audio & Live Visual Broadcast',
-    year: '2025',
-    description: 'Dynamic, high-energy live radio show broadcast featuring precision audio mixing, host vocal processing, rhythmic stingers, commercial station sound design, and live-streamed video capture.',
-    role: 'Lead Sound Designer, Broadcast Audio Engineer & Video Editor',
-    clientOrContext: 'Radio Show Live Broadcast & Production',
-    software: ['Pro Tools', 'Adobe Audition', 'DaVinci Resolve', 'Premiere Pro'],
-    thumbnail: '/videos/ay6khcyf_thumb.jpg',
-    heroImage: '/videos/ay6khcyf_poster.jpg',
-    videoUrl: '/videos/ay6khcyf_video.mp4',
-    externalUrl: 'https://jumpshare.com/s/Ay6kHCYfGP2s3hW06wJQ',
-    externalUrlLabel: 'WATCH ON JUMPSHARE',
-    aspectRatio: 'portrait',
-    featured: true,
-    creativeProcess: [
-      'Mastered real-time radio broadcast loudness and dynamic multiband compression for broadcast vocal clarity.',
-      'Designed custom station sound IDs, sonic sweepers, and seamless segue transitions between segments.',
-      'Edited and color-graded vertical video footage for digital multi-platform distribution and station reels.'
-    ],
-    beforeAfter: {
-      labelBefore: 'Raw Studio Mic Feeds',
-      labelAfter: 'Broadcast Master Radio Mix',
-      imageBefore: 'https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=1200&auto=format&fit=crop',
-      imageAfter: '/videos/ay6khcyf_poster.jpg',
-      description: 'Dynamic range control, station acoustic room treatment, vocal de-essing, and broadcast color grade.'
-    },
-    finalResultText: 'Delivered a signature radio broadcast production with pristine audio clarity, energetic flow, and high-impact visual promotion.',
-    gallery: [
-      '/videos/ay6khcyf_poster.jpg',
-      '/videos/ay6khcyf_thumb.jpg'
-    ]
-  },
-  {
-    id: 'short-ad-film-kinetic',
-    number: '11',
-    title: 'SHORT AD FILM // KINETIC ENERGY SPOT',
-    category: 'SHORT AD FILM',
-    categoryDisplay: 'Short Ad Film / Beverage Commercial',
-    year: '2024',
-    description: 'High-energy 15-second digital ad crafted for rapid audience retention, featuring ice-droplet macro slow motion, dynamic speed ramping, neon kinetic typography, and sub-bass drop impact.',
-    role: 'Commercial Video Editor & Colorist',
-    clientOrContext: 'Kinetic Fuel Zero-Sugar Energy Commercial',
-    software: ['Premiere Pro', 'DaVinci Resolve', 'Logic Pro', 'Audition'],
-    thumbnail: 'https://images.unsplash.com/photo-1551024709-8f23befc6f87?q=80&w=1200&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1551024709-8f23befc6f87?q=80&w=1600&auto=format&fit=crop',
-    videoUrl: 'https://cdn.jumpshare.com/preview/vw64keW9QzxrsAm74YyQs_Dthi5alxYlZnuvPy3tAEq_LRC3taoj7CFbgo0TT8e7HRm7REAjDOWkANdLVaXv2DS7jRJUAAIR48_-gQIBfyYGDPk1EGnE7-h4JX7jDLp9Jg6PfL_cIPtxNMFz_CBQaW6yjbN-I2pg_cnoHs_AmgI.mp4',
-    aspectRatio: 'tall',
-    creativeProcess: [
-      'Crafted a high-retention 15-second storyboard maximizing immediate can crack Foley and sparkling carbonation.',
-      'Speed ramped phantom 1000fps ice pour shots with rhythmic whip-pan camera transitions.',
-      'Color graded vibrant citrus yellows and electric limes with saturated punch and clean whites.'
-    ],
-    beforeAfter: {
-      labelBefore: 'Raw Flat B-Roll Plate',
-      labelAfter: 'Final Dynamic Commercial Master',
-      imageBefore: 'https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop',
-      imageAfter: 'https://images.unsplash.com/photo-1551024709-8f23befc6f87?q=80&w=1200&auto=format&fit=crop',
-      description: 'Raw high-speed plate transformed into an electrifying, thirst-inducing beverage commercial.'
-    },
-    finalResultText: 'Commercial cut that drove a 2.8x increase in average watch completion rate across all major digital platforms.',
-    gallery: [
-      'https://images.unsplash.com/photo-1551024709-8f23befc6f87?q=80&w=1200&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1546548970-71785318a17b?q=80&w=1200&auto=format&fit=crop'
-    ]
-  },
-  {
-    id: 'graphic-product-packaging',
-    number: '12',
-    title: 'PRODUCT DESIGN // AURA BOTANICALS',
-    category: 'GRAPHIC DESIGN',
-    categoryDisplay: 'Graphic Design / Product & Packaging',
-    year: '2024',
-    description: 'Holistic product design and packaging system for an organic skincare line, featuring Swiss grid label typography, matte foil stamped boxes, and tactile amber glass vessels.',
-    role: 'Packaging Graphic Designer & Identity Stylist',
-    clientOrContext: 'Direct-to-Consumer Botanical Skincare Brand',
-    software: ['Illustrator', 'Photoshop', 'Dimension', 'InDesign'],
-    thumbnail: '/images/product_rohan_poster.jpg',
-    heroImage: '/images/product_rohan_poster.jpg',
-    videoUrl: '/videos/product_rohan.mp4',
-    externalUrl: 'https://savedly.net/f/awhqe998',
-    externalUrlLabel: 'SAVEDLY SOURCE',
-    aspectRatio: 'tall',
-    featured: true,
-    creativeProcess: [
-      'Established a minimalist Swiss typographic system balancing high-contrast serif headers with micro-grotesque ingredients.',
-      'Engineered pre-press die-line schematics with custom embossed seal lines and zero-waste folding flaps.',
-      'Created photo-realistic 3D staging renders for e-commerce launch catalogs and social advertisement banners.'
-    ],
-    beforeAfter: {
-      labelBefore: 'Flat Technical Die-Line',
-      labelAfter: 'Finished Product Package',
-      imageBefore: 'https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=1200&auto=format&fit=crop',
-      imageAfter: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200&auto=format&fit=crop',
-      description: 'Precision alignment between 2D vector die-cut measurements and tangible 3D shelf presence.'
-    },
-    finalResultText: 'Packaging design that achieved national retail shelf placement and a 40% uptick in customer unboxing shares.',
-    gallery: [
-      'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1200&auto=format&fit=crop'
-    ]
-  },
-  {
-    id: 'graphic-props-schematics',
-    number: '13',
-    title: '@DIETCOKE X CHRISTMAS 🌲',
-    category: 'GRAPHIC DESIGN',
-    categoryDisplay: 'Graphic Design / Holiday Visuals',
-    year: '2025',
-    description: 'tried making visuals for diet coke in the christmas theme for this season :) #dietcoke #explore #fyp #graphic #christmas explorepage fypシ cokepaglu',
-    role: 'Visual & Motion Graphic Designer',
-    clientOrContext: '@dietcoke X Christmas Seasonal Exploration',
-    software: ['Photoshop', 'After Effects', 'Illustrator', 'Premiere Pro'],
-    thumbnail: '/images/dietcoke_christmas_poster.jpg',
-    heroImage: '/images/dietcoke_christmas_poster.jpg',
-    videoUrl: '/videos/dietcoke_christmas.mp4',
-    externalUrl: 'https://savedly.net/f/qh3puax8',
-    aspectRatio: 'tall',
-    creativeProcess: [
-      'Visual development exploring Diet Coke branding reimagined with frosty pine needles, iced condensation, and holiday lighting.',
-      'Composed vertical 9:16 social reel format with dynamic camera motion, rhythmic cuts, and atmospheric holiday soundtrack.',
-      'Crafted typography and seasonal iconography optimized for Instagram explore feed engagement.'
-    ],
-    beforeAfter: {
-      labelBefore: 'Raw Can Mockup',
-      labelAfter: 'Final Christmas Visual',
-      imageBefore: '/images/dietcoke_christmas_frame4.jpg',
-      imageAfter: '/images/dietcoke_christmas_poster.jpg',
-      description: 'Holiday visual styling transforming commercial packshot into a cinematic winter celebration.'
-    },
-    finalResultText: 'High-engagement viral social visual exploration celebrating Diet Coke in festive Christmas aesthetics.',
-    gallery: [
-      '/images/dietcoke_christmas_poster.jpg',
-      '/images/dietcoke_christmas_frame4.jpg'
-    ]
-  },
-  {
     id: 'sketch-gallery-character-concept',
     number: '14',
-    title: 'SKETCH VAULT // DYNAMIC GESTURE & CHARACTER ART',
+    title: 'Character Sketches',
     category: 'SKETCH GALLERY',
-    categoryDisplay: 'Sketch Gallery / Gestural Studies & Concept Ink',
+    categoryDisplay: 'Gesture & Character Studies',
     year: '2025',
-    description: 'Raw exploratory sketchbook studies, gestural anatomy figures, pencil weight explorations, and stylized character silhouettes bridging traditional sketching with digital refinement.',
+    description: 'Exploratory sketchbook figures, pencil weight studies, and stylized character silhouettes bridging analog and digital craft.',
     role: 'Concept Artist & Traditional Sketcher',
     clientOrContext: 'Personal Sketchbook & Visual Development R&D',
     software: ['Graphite 2B', 'Charcoal', 'Micron Fine-liners', 'Procreate'],
@@ -541,11 +277,11 @@ export const PROJECTS: Project[] = [
   {
     id: 'sketch-gallery-storyboards',
     number: '15',
-    title: 'SKETCH VAULT // TVC STORYBOARD & CAMERA THUMBNAILS',
+    title: 'TVC Storyboards',
     category: 'SKETCH GALLERY',
-    categoryDisplay: 'Sketch Gallery / Commercial Storyboard & Camera Blocking',
+    categoryDisplay: 'Camera Blocking & Thumbnails',
     year: '2025',
-    description: 'Rapid thumbnail sketch sequences capturing camera blocking, dramatic chiaroscuro framing, lens focal length choices, and kinetic action cuts for commercials and motion pieces.',
+    description: 'Rapid storyboard sequences capturing camera framing, lighting contrast, and shot composition for commercials.',
     role: 'Storyboard Artist & Visual Storyteller',
     clientOrContext: 'Commercial Pre-Production & Visual Direction Bible',
     software: ['Indian Ink', 'Copic Warm Gray Markers', 'Photoshop'],
@@ -581,11 +317,11 @@ export const PROJECTS: Project[] = [
   {
     id: 'digital-art-suite',
     number: '16',
-    title: 'DIGITAL ART // CONCEPT ART & 2D VECTOR SUITE',
+    title: 'Digital Art Suite',
     category: 'DIGITAL ART',
-    categoryDisplay: 'Digital Art / Concept Painting & Vector Illustrations',
+    categoryDisplay: 'Concept Painting & Vector Art',
     year: '2025',
-    description: 'A curated suite of digital paintings, character concepts, environmental keyframes, and vector illustrations crafted in Photoshop, Procreate, and Illustrator.',
+    description: 'Curated collection of digital paintings, character concepts, keyframes, and clean vector illustrations.',
     role: 'Digital Illustrator & Concept Artist',
     clientOrContext: 'Personal Visual Development & Concept Art Series',
     software: ['Photoshop', 'Procreate', 'Illustrator', 'Wacom'],
@@ -674,73 +410,73 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 export const PROCESS_STAGES: ProcessStage[] = [
   {
     number: '01',
-    phase: 'IDEATE',
-    title: 'CONCEPT & STORY',
-    description: 'Deconstructing the core idea, story beats, emotional tone, and target visual direction before touching software.',
-    deliverables: ['Creative Brief', 'Narrative Arc', 'References & Vision Board'],
-    iconMarker: 'REC'
+    phase: 'Ideate',
+    title: 'Concept & Story',
+    description: 'Defining the core idea, narrative beats, emotional tone, and visual direction before production begins.',
+    deliverables: ['Creative Brief', 'Narrative Arc', 'Vision Board'],
+    iconMarker: '01'
   },
   {
     number: '02',
-    phase: 'DESIGN',
-    title: 'BOARDS & SYSTEMS',
-    description: 'Developing moodboards, color palettes, typographic hierarchies, styleframes, and rough storyboard animatics.',
-    deliverables: ['Styleframes', 'Grid Hierarchy', 'Typographic Specs', 'Audio Reference'],
-    iconMarker: 'GRID'
+    phase: 'Design',
+    title: 'Boards & Systems',
+    description: 'Building moodboards, palettes, typography hierarchies, styleframes, and storyboard animatics.',
+    deliverables: ['Styleframes', 'Visual Grid', 'Storyboards', 'Audio Guide'],
+    iconMarker: '02'
   },
   {
     number: '03',
-    phase: 'CREATE',
-    title: 'PRODUCTION & EXECUTION',
-    description: 'The core craft phase: timeline assembly, 3D modeling, camera tracking, VFX keying, and motion animation.',
-    deliverables: ['Timeline Rough Cut', 'VFX Composites', 'Motion Elements', '3D Asset Passes'],
-    iconMarker: 'RENDER'
+    phase: 'Create',
+    title: 'Production',
+    description: 'Executing timeline edits, 3D modeling, camera tracking, VFX compositing, and motion graphics.',
+    deliverables: ['Rough Cut', 'VFX Passes', 'Motion Assets', '3D Renders'],
+    iconMarker: '03'
   },
   {
     number: '04',
-    phase: 'POLISH',
-    title: 'COLOR & SOUND FINISH',
-    description: 'Finalizing the piece with meticulous color timing, audio mastering, optical grain matching, and multi-format exports.',
-    deliverables: ['Final Color Grade', 'Master Audio Mix', 'ProRes Master', 'Web & Social Deliveries'],
-    iconMarker: 'MASTER'
+    phase: 'Polish',
+    title: 'Color & Sound',
+    description: 'Finishing every detail with color grading, audio mixing, grain matching, and multi-format delivery.',
+    deliverables: ['Color Grade', 'Audio Master', 'ProRes Output', 'Social Cuts'],
+    iconMarker: '04'
   }
 ];
 
 export const JOURNEY_ITEMS: JourneyMilestone[] = [
   {
     number: '01',
-    title: 'Independent Filmmaking & Video Direction',
-    category: 'Creative Project',
-    description: 'Spearheaded complete visual post-production for independent short projects, overseeing editorial pacing, custom sound design, and color grading.',
+    title: 'Independent Film & Direction',
+    category: 'Film',
+    description: 'Led complete post-production for short films, including narrative editing, sound design, and color grading.',
     year: '2025',
-    linkText: 'VIEW CASE STUDY ↗',
+    linkText: 'View Case',
     deliverable: 'Shortfilm & Narrative Edit'
   },
   {
     number: '02',
-    title: 'Motion Design & Title Identity Series',
-    category: 'Design Commission',
-    description: 'Explored experimental kinetic type treatments and audio-reactive title sequences blending Swiss modernist grid aesthetics with raw cinematic textures.',
+    title: 'Motion & Title Identity',
+    category: 'Motion',
+    description: 'Designed kinetic typography systems and audio-reactive title sequences combining grid precision with film grain.',
     year: '2024',
-    linkText: 'EXPLORE REEL ↗',
+    linkText: 'Explore Reel',
     deliverable: 'Animation & Title Sequences'
   },
   {
     number: '03',
-    title: 'VFX Compositing & Clean Plate R&D',
-    category: 'Freelance & Research',
-    description: 'Executed planar camera tracking, green screen extractions, match-moving, and procedural particle integration across live-action test footage.',
+    title: 'VFX Compositing R&D',
+    category: 'VFX',
+    description: 'Executed planar tracking, rotoscoping, clean plates, and seamless CGI integration for live-action footage.',
     year: '2024',
-    linkText: 'INSPECT BREAKDOWN ↗',
+    linkText: 'Inspect Work',
     deliverable: 'Compositing Passes'
   },
   {
     number: '04',
-    title: '3D Worldbuilding & Visual Systems Experiment',
-    category: 'Personal Experiment',
-    description: 'Authored monolithic architectural environments in Blender, focusing on volumetric sunlight physics, photoreal surface micro-imperfections, and camera optics.',
+    title: '3D Worldbuilding Studies',
+    category: '3D Art',
+    description: 'Built architectural environments in Blender focused on volumetric sunlight, PBR shaders, and camera optics.',
     year: '2023',
-    linkText: 'SEE ARTWORK ↗',
+    linkText: 'See Artwork',
     deliverable: '3D Environments'
   }
 ];
@@ -748,108 +484,84 @@ export const JOURNEY_ITEMS: JourneyMilestone[] = [
 export const ANIMATION_2D_GALLERY: AnimationWorkItem[] = [
   {
     id: 'anim-2d-01',
-    title: 'Streaming Story // Full 2D Character Short Film',
+    title: 'Streaming Story',
     type: 'video',
     mediaUrl: '/videos/animation-2d/anim2d_01_g5k58uqy.mp4',
     tag: 'Narrative Short',
     aspect: 'landscape',
-    description: 'Complete character narrative short film featuring hand-keyed character acting, lip-sync, dynamic transitions, and background staging.',
-    software: ['Toon Boom Harmony', 'After Effects', 'Premiere Pro'],
+    description: 'Hand-keyed 2D character short film featuring expressive acting, lip-sync, and dynamic scene staging.',
+    software: ['Toon Boom', 'After Effects', 'Premiere Pro'],
     duration: 'Full Cut',
     savedlyUrl: 'https://savedly.net/f/g5k58uqy'
   },
   {
-    id: 'anim-2d-02',
-    title: 'Ocean Voyage // Boat Rig & Wave Dynamics #02',
-    type: 'video',
-    mediaUrl: '/videos/animation-2d/anim2d_02_uyurzts2.mp4',
-    tag: 'Wave Physics',
-    aspect: 'landscape',
-    description: 'Secondary wave buoyancy, secondary action, and water crest interaction on a stylized floating vessel.',
-    software: ['Adobe Animate', 'After Effects'],
-    duration: 'Physics Study',
-    savedlyUrl: 'https://savedly.net/f/uyurzts2'
-  },
-  {
     id: 'anim-2d-03',
-    title: 'Nautical Drift // Boat Wave Buoyancy #01',
+    title: 'Nautical Drift',
     type: 'video',
     mediaUrl: '/videos/animation-2d/anim2d_03_2zqhnxyj.mp4',
-    tag: 'Buoyancy & Waves',
+    tag: 'Buoyancy Study',
     aspect: 'landscape',
-    description: 'Primary ocean wave physics and floating vessel keyframe study with rhythmic crest easing and hull rotation.',
+    description: 'Ocean wave keyframe exercise focusing on smooth crest easing and natural hull rotation.',
     software: ['Adobe Animate', 'After Effects'],
     duration: 'Fluid Motion',
     savedlyUrl: 'https://savedly.net/f/2zqhnxyj'
   },
   {
     id: 'anim-2d-04',
-    title: 'Pendulum Arcs // Gravitational Timing & Easing #01',
+    title: 'Pendulum Arcs',
     type: 'video',
     mediaUrl: '/videos/animation-2d/anim2d_04_7zw7f7cx.mp4',
     tag: 'Arcs & Timing',
     aspect: 'landscape',
-    description: 'Foundational mechanical timing exercise demonstrating gravitational acceleration, pendulum overshoot, and natural decay arcs.',
+    description: 'Foundational timing exercise showing gravitational acceleration, overshoot, and decay arcs.',
     software: ['Adobe Animate', 'TVPaint'],
     duration: 'Arc Study',
     savedlyUrl: 'https://savedly.net/f/7zw7f7cx'
   },
   {
-    id: 'anim-2d-05',
-    title: 'Animated Self-Intro // "Hi! I am Rohan"',
-    type: 'video',
-    mediaUrl: '/videos/animation-2d/anim2d_05_48qytahx.mp4',
-    tag: 'Character Acting',
-    aspect: 'landscape',
-    description: 'Charming hand-drawn animated persona self-introduction showcasing friendly character appeal, wave gesture, and personality keying.',
-    software: ['Toon Boom Harmony', 'After Effects'],
-    duration: 'Self Intro',
-    savedlyUrl: 'https://savedly.net/f/48qytahx'
-  },
-  {
     id: 'anim-2d-06',
-    title: 'Rohan Walk Cycle // Full 8-Frame Kinetic Stride',
+    title: 'Character Walk Cycle',
     type: 'video',
     mediaUrl: '/videos/animation-2d/anim2d_06_r5zsf6p9.mp4',
     tag: 'Walk Cycle',
     aspect: 'landscape',
-    description: 'Complete 2D character walk cycle breaking down contact, down, passing, and up poses with fluid spine and hair secondary motion.',
+    description: 'Eight-frame character walk cycle with contact, passing, and fluid secondary hair motion.',
     software: ['Adobe Animate', 'Photoshop'],
     duration: 'Cycle Loop',
     savedlyUrl: 'https://savedly.net/f/r5zsf6p9'
   },
   {
     id: 'anim-2d-07',
-    title: 'Bouncing Ball Dynamics // Squash & Stretch #01',
+    title: 'Bouncing Ball',
     type: 'video',
     mediaUrl: '/videos/animation-2d/anim2d_07_krh7cxgv.mp4',
     tag: 'Squash & Stretch',
     aspect: 'landscape',
-    description: 'Classical 12 animation principles breakdown demonstrating mass preservation, vertical squashing, and apex hang-time.',
-    software: ['Traditional Keyframing', 'Adobe Animate'],
+    description: 'Classic animation study focused on volume preservation, impact squash, and apex hang-time.',
+    software: ['Adobe Animate'],
     duration: 'Physics Keying',
     savedlyUrl: 'https://savedly.net/f/krh7cxgv'
   },
   {
     id: 'anim-2d-08',
-    title: 'Metamorphosis // Fluid Organic Shape-Shift',
+    title: 'Fluid Morph',
     type: 'video',
     mediaUrl: '/videos/animation-2d/anim2d_08_p7em968m.mp4',
     tag: 'Morphing',
     aspect: 'landscape',
-    description: 'Seamless fluid morphing transformation between organic silhouettes, studying volume conservation and graphic path transitions.',
-    software: ['Toon Boom Harmony', 'After Effects'],
+    description: 'Organic shape-shifting transition studying smooth volume conservation and graphic flow.',
+    software: ['Toon Boom', 'After Effects'],
     duration: 'Morph Study',
     savedlyUrl: 'https://savedly.net/f/p7em968m'
   },
   {
     id: 'anim-2d-09',
-    title: 'Kinetic Name ID // "ROHAN" Title Animation',
+    title: 'Kinetic Name ID',
     type: 'video',
     mediaUrl: '/videos/animation-2d/anim2d_09_mxrra26b.mp4',
     tag: 'Title Animation',
     aspect: 'landscape',
-    description: 'High-impact kinetic typography and logo reveal animating the creator name with fluid strokes and energetic camera pushes.',
+    description: 'Energetic kinetic typography and personal title reveal with fluid stroke animation.',
     software: ['After Effects', 'Illustrator'],
     duration: 'Title Reveal',
     savedlyUrl: 'https://savedly.net/f/mxrra26b'

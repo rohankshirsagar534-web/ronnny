@@ -74,7 +74,7 @@ export const WebExperienceGallery: React.FC = () => {
   return (
     <div
       id="web-experience-gallery-space"
-      className="mt-14 mb-8 bg-[#0d0d0d] text-white rounded-3xl p-6 sm:p-8 md:p-10 border border-white/15 shadow-2xl relative overflow-hidden"
+      className="mt-12 mb-6 bg-[#0d0d0d] text-white rounded-3xl p-6 sm:p-8 md:p-10 border border-white/15 shadow-2xl relative overflow-hidden"
     >
       {/* Decorative Studio Glows & Subtle Architectural Grid */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-[#F7A928]/12 rounded-full blur-3xl pointer-events-none" />
@@ -88,27 +88,26 @@ export const WebExperienceGallery: React.FC = () => {
         }}
       />
 
-      {/* Vault Header matching 2D Animation Studio & Showreels Vault */}
+      {/* Vault Header matching Studio Vaults */}
       <div className="relative z-10 flex flex-col gap-6 pb-6 mb-8 border-b border-white/10">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-          <div>
-            <div className="flex items-center gap-2 text-xs font-mono tracking-widest text-[#F7A928] uppercase mb-2">
-              <span className="inline-block w-2 h-2 rounded-full bg-[#F7A928] animate-pulse" />
-              <span>EXCLUSIVE ARCHIVE // INTERACTIVE UI &amp; WEB VAULT</span>
-            </div>
-            <h3 className="font-display font-black text-3xl sm:text-4xl md:text-5xl uppercase tracking-tight text-white flex flex-wrap items-center gap-3">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+          <div className="min-w-0">
+            <span className="block text-xs font-mono tracking-widest text-[#F7A928] uppercase mb-2">
+              Interactive UI &amp; Web Archive
+            </span>
+            <h3 className="font-display font-black text-3xl sm:text-4xl md:text-5xl uppercase tracking-tight leading-none text-white flex flex-wrap items-center gap-3">
               <span>WEB &amp; DIGITAL</span>
-              <span className="text-[#F7A928] font-mono text-xl sm:text-2xl font-bold px-2.5 py-0.5 rounded-xs border border-[#F7A928]/30 bg-[#F7A928]/10">
+              <span className="text-[#F7A928] font-mono text-base sm:text-xl font-bold px-2.5 py-1 rounded-xs border border-[#F7A928]/30 bg-[#F7A928]/10">
                 EXPERIENCES
               </span>
             </h3>
-            <p className="text-white/70 text-xs sm:text-sm font-mono mt-2 max-w-2xl leading-relaxed">
-              Live screen-recorded interaction flows, responsive web interfaces, curated moodboard reels, and tokenized design systems in one dedicated digital studio.
+            <p className="text-white/65 text-xs sm:text-sm mt-2.5 max-w-2xl leading-relaxed">
+              Recorded UI interactions, responsive web layouts, moodboard reels, and design systems.
             </p>
           </div>
 
-          <div className="text-[11px] font-mono text-white/50 uppercase tracking-wider shrink-0">
-            <span className="text-[#F7A928] font-bold">{filteredItems.length}</span> / {WEB_EXPERIENCE_ITEMS.length} ASSETS // HOVER TO PREVIEW • CLICK TO INSPECT
+          <div className="text-xs font-mono text-white/50 uppercase tracking-wider shrink-0 tabular-nums">
+            <span className="text-[#F7A928] font-bold">{filteredItems.length}</span> / {WEB_EXPERIENCE_ITEMS.length} Assets
           </div>
         </div>
 
@@ -162,8 +161,8 @@ export const WebExperienceGallery: React.FC = () => {
                   <span className="w-2 h-2 rounded-full bg-white/20" />
                   <span className="w-2 h-2 rounded-full bg-white/10" />
                 </div>
-                <span className="font-mono text-[9px] text-white/45 uppercase tracking-widest">
-                  WEB #{String(idx + 1).padStart(2, '0')} // {isVideo ? 'LIVE REEL' : 'UI SCREEN'}
+                <span className="font-mono text-[9px] text-white/45 uppercase tracking-widest tabular-nums">
+                  #{String(idx + 1).padStart(2, '0')} · {isVideo ? 'LIVE REEL' : 'UI SCREEN'}
                 </span>
               </div>
 
@@ -290,10 +289,10 @@ export const WebExperienceGallery: React.FC = () => {
           >
             {/* Modal Top Bar */}
             <div className="flex items-center justify-between px-6 py-4 border-b border-white/10 bg-[#161616]">
-              <div className="flex items-center gap-2 text-xs font-mono">
-                <span className="text-[#F7A928] font-bold">WEB &amp; DIGITAL ARCHIVE</span>
-                <span className="text-white/30">//</span>
-                <span className="text-white/80 uppercase font-bold">
+              <div className="flex items-center gap-2 text-xs font-mono min-w-0">
+                <span className="text-[#F7A928] font-bold uppercase shrink-0">Web &amp; Digital</span>
+                <span className="text-white/30" aria-hidden="true">·</span>
+                <span className="text-white/80 uppercase font-bold truncate">
                   {activeModalItem.category}
                 </span>
               </div>

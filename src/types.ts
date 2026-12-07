@@ -1,5 +1,6 @@
 export type ProjectCategory = 
   | 'ALL'
+  | 'ILLUSTRATOR PROJECTS'
   | 'SHORT AD FILM'
   | '2D ANIMATION'
   | 'SHOWREELS'
@@ -9,7 +10,8 @@ export type ProjectCategory =
   | 'GRAPHIC DESIGN'
   | 'DIGITAL ART'
   | 'SKETCH GALLERY'
-  | 'WEB';
+  | 'WEB'
+  | 'AR VR LABS';
 
 export interface DigitalArtItem {
   id: string;
@@ -181,3 +183,31 @@ export interface SketchItem {
   aspect: 'portrait' | 'landscape' | 'square';
   tags: string[];
 }
+
+export interface IllustratorProjectItem {
+  id: string;
+  title: string;
+  subtitle?: string;
+  category: 'Brand & Logo' | 'Digital Art' | 'Digital Signage' | 'Print Artboards';
+  mediaType: 'image' | 'video' | 'pdf';
+  orientation: 'landscape' | 'portrait';
+  mediaUrl: string;
+  posterUrl: string;
+  pdfUrl?: string;
+  year: string;
+  software: string[];
+  description: string;
+}
+
+export interface ArVrLabItem {
+  id: string;
+  title: string;
+  category: string;
+  videoUrl: string;
+  posterUrl: string;
+  duration: string;
+  year: string;
+  software: string[];
+  description: string;
+}
+

@@ -38,7 +38,7 @@ export const SketchGallery: React.FC = () => {
   return (
     <div
       id="sketch-gallery-vault"
-      className="mt-14 mb-8 bg-[#0d0d0d] text-white rounded-3xl p-6 sm:p-8 md:p-10 border border-white/15 shadow-2xl relative overflow-hidden"
+      className="mt-12 mb-6 bg-[#0d0d0d] text-white rounded-3xl p-6 sm:p-8 md:p-10 border border-white/15 shadow-2xl relative overflow-hidden"
     >
       {/* Decorative Ambient Glows matching Studio Vaults */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-[#F7A928]/10 rounded-full blur-3xl pointer-events-none" />
@@ -46,23 +46,25 @@ export const SketchGallery: React.FC = () => {
 
       {/* Vault Header */}
       <div className="relative z-10 flex flex-col gap-6 pb-6 mb-8 border-b border-white/10">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-          <div>
-            <div className="flex items-center gap-2 text-xs font-mono tracking-widest text-[#F7A928] uppercase mb-2">
-              <span className="inline-block w-2 h-2 rounded-full bg-[#F7A928] animate-pulse" />
-              <span>ANALOG ARCHIVE // SKETCHBOOK VAULT</span>
-            </div>
-            <h3 className="font-display font-black text-3xl sm:text-4xl md:text-5xl uppercase tracking-tight text-white flex flex-wrap items-center gap-3">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+          <div className="min-w-0">
+            <span className="block text-xs font-mono tracking-widest text-[#F7A928] uppercase mb-2">
+              Analog Sketchbook Archive
+            </span>
+            <h3 className="font-display font-black text-3xl sm:text-4xl md:text-5xl uppercase tracking-tight leading-none text-white flex flex-wrap items-center gap-3">
               <span>SKETCH</span>
-              <span className="text-[#F7A928] font-mono text-xl sm:text-2xl font-bold px-2.5 py-0.5 rounded-xs border border-[#F7A928]/30 bg-[#F7A928]/10 inline-flex items-center gap-1.5">
-                <PenTool size={18} />
+              <span className="text-[#F7A928] font-mono text-base sm:text-xl font-bold px-2.5 py-1 rounded-xs border border-[#F7A928]/30 bg-[#F7A928]/10 inline-flex items-center gap-1.5">
+                <PenTool size={16} />
                 <span>GALLERY</span>
               </span>
             </h3>
+            <p className="text-white/65 text-xs sm:text-sm mt-2.5 max-w-2xl leading-relaxed">
+              Hand-drawn character studies, storyboards, ink compositions, and observational sketches.
+            </p>
           </div>
 
-          <div className="text-[11px] font-mono text-white/50 uppercase tracking-wider shrink-0">
-            <span className="text-[#F7A928] font-bold">{filteredSketches.length}</span> / {SKETCH_GALLERY_ITEMS.length} SKETCHES // CLICK TO INSPECT
+          <div className="text-xs font-mono text-white/50 uppercase tracking-wider shrink-0 tabular-nums">
+            <span className="text-[#F7A928] font-bold">{filteredSketches.length}</span> / {SKETCH_GALLERY_ITEMS.length} Sketches
           </div>
         </div>
 
@@ -150,10 +152,10 @@ export const SketchGallery: React.FC = () => {
           >
             {/* Modal Top Bar */}
             <div className="flex items-center justify-between px-6 py-4 border-b border-white/10 bg-[#181818]">
-              <div className="flex items-center gap-2 text-xs font-mono">
-                <span className="text-[#F7A928] font-bold">SKETCH GALLERY</span>
-                <span className="text-white/30">//</span>
-                <span className="text-white/80 uppercase font-bold">{activeSketchModal.title}</span>
+              <div className="flex items-center gap-2 text-xs font-mono min-w-0">
+                <span className="text-[#F7A928] font-bold uppercase shrink-0">Sketch Gallery</span>
+                <span className="text-white/30" aria-hidden="true">·</span>
+                <span className="text-white/80 uppercase font-bold truncate">{activeSketchModal.title}</span>
               </div>
               <button
                 type="button"

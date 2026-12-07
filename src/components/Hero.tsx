@@ -35,10 +35,10 @@ export const Hero: React.FC<HeroProps> = ({ onExploreClick }) => {
   return (
     <section
       id="home"
-      className="relative min-h-[92vh] pt-28 pb-12 sm:pt-32 sm:pb-16 flex flex-col justify-between overflow-hidden film-grain font-bold text-[20px] leading-[23px]"
+      className="relative min-h-[92vh] pt-24 pb-12 sm:pt-28 sm:pb-16 flex flex-col justify-between overflow-hidden film-grain"
     >
-      {/* Decorative background grid line accents */}
-      <div className="absolute inset-0 pointer-events-none max-w-[1440px] mx-auto px-5 sm:px-8 md:px-12 grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-6 opacity-20">
+      {/* Subtle architectural background grid lines */}
+      <div className="absolute inset-0 pointer-events-none max-w-[1440px] mx-auto px-5 sm:px-8 md:px-12 grid grid-cols-4 md:grid-cols-8 lg:grid-cols-12 gap-6 opacity-15">
         <div className="border-r border-black/30 h-full"></div>
         <div className="border-r border-black/30 h-full hidden md:block"></div>
         <div className="border-r border-black/30 h-full"></div>
@@ -49,55 +49,50 @@ export const Hero: React.FC<HeroProps> = ({ onExploreClick }) => {
       </div>
 
       <div className="max-w-[1440px] mx-auto px-5 sm:px-8 md:px-12 w-full my-auto z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
-          
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* LEFT SIDE: Editorial Typography & Actions */}
-          <div className="lg:col-span-7 flex flex-col justify-center">
-            
-            {/* Small Top Metadata Badge */}
-            <div className="flex items-center gap-3 mb-6">
-              <div className="w-2.5 h-2.5 bg-[#F7A928] rounded-full"></div>
-              <div className="flex flex-col">
-                <span className="font-mono text-[28px] leading-[42px] tracking-widest uppercase font-bold text-black">
-                  {PERSONAL_INFO.name}
-                </span>
-                <span className="font-mono text-[16px] tracking-widest uppercase text-[#555555]">
-                  {PERSONAL_INFO.shortRole}
-                </span>
+          <div className="lg:col-span-7 flex flex-col justify-center min-w-0">
+            {/* Clean Top Eyebrow */}
+            <div className="flex flex-wrap items-center justify-between gap-2 pb-5 mb-6 border-b border-black/10">
+              <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-mono uppercase tracking-wider">
+                <span className="font-bold text-black">{PERSONAL_INFO.name}</span>
+                <span className="text-black/30" aria-hidden="true">·</span>
+                <span className="text-[#555555]">{PERSONAL_INFO.shortRole}</span>
               </div>
-              <span className="text-black/30 font-mono text-xs ml-auto hidden sm:inline-block">
-                [ EDITION 2026 // VOL. 01 ]
+              <span className="font-mono text-xs text-black/45 tracking-wider uppercase hidden sm:inline tabular-nums">
+                Portfolio 2026
               </span>
             </div>
 
-            {/* Main Headline (Oversized Editorial Typography) */}
+            {/* Main Headline — Responsive scale, zero overflow */}
             <h1
               id="hero-main-title"
-              className="font-display font-black text-black text-[69px] leading-[84.72px] tracking-tighter uppercase mb-6 select-none"
+              className="font-display font-black text-black text-4xl sm:text-6xl md:text-7xl xl:text-[78px] leading-[0.95] tracking-tight uppercase mb-6 select-none text-balance"
             >
-              VISUAL<br />
-              <span className="text-black inline-flex items-center leading-[98.72px]">
+              VISUAL
+              <br />
+              <span className="inline-flex items-baseline">
                 STORYTELLER<span className="text-[#F7A928]">.</span>
               </span>
             </h1>
 
-            {/* Secondary Subtitle & Bio intro */}
-            <p className="text-base sm:text-lg md:text-xl text-[#444444] font-normal leading-relaxed max-w-xl mb-9">
+            {/* Concise Supporting Subtitle */}
+            <p className="text-base sm:text-lg text-[#444444] font-normal leading-relaxed max-w-xl mb-8">
               {PERSONAL_INFO.heroSubtext}
             </p>
 
-            {/* Action Buttons */}
-            <div className="flex flex-wrap items-center gap-4">
+            {/* Primary & Secondary Action Buttons */}
+            <div className="flex flex-wrap items-center gap-3.5">
               <a
                 id="hero-view-work-btn"
                 href="#work"
                 onClick={scrollToWork}
-                className="group inline-flex items-center justify-center gap-3 px-7 py-3.5 bg-black text-[#F5F4F0] font-semibold text-xs sm:text-sm tracking-wider uppercase rounded-xs transition-all duration-300 hover:bg-[#F7A928] hover:text-black hover:shadow-lg focus:outline-hidden"
+                className="group inline-flex items-center justify-center gap-2.5 px-6 py-3.5 bg-black text-[#F5F4F0] font-semibold text-xs sm:text-sm tracking-wider uppercase rounded-md transition-all duration-200 hover:bg-[#F7A928] hover:text-black hover:shadow-md focus:outline-hidden whitespace-nowrap"
               >
-                <span>VIEW MY WORK</span>
+                <span>View My Work</span>
                 <ArrowUpRight
-                  size={18}
-                  className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  size={17}
+                  className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                 />
               </a>
 
@@ -105,26 +100,29 @@ export const Hero: React.FC<HeroProps> = ({ onExploreClick }) => {
                 id="hero-contact-btn"
                 href="#contact"
                 onClick={scrollToContact}
-                className="group inline-flex items-center justify-center gap-3 px-7 py-3.5 bg-transparent border border-black/30 text-black font-semibold text-xs sm:text-sm tracking-wider uppercase rounded-xs transition-all duration-300 hover:border-black hover:bg-black hover:text-[#F7A928] focus:outline-hidden"
+                className="group inline-flex items-center justify-center gap-2.5 px-6 py-3.5 bg-transparent border border-black/25 text-black font-semibold text-xs sm:text-sm tracking-wider uppercase rounded-md transition-all duration-200 hover:border-black hover:bg-black hover:text-[#F7A928] focus:outline-hidden whitespace-nowrap"
               >
-                <span>LET'S TALK</span>
+                <span>Let&apos;s Talk</span>
                 <ArrowUpRight
-                  size={18}
-                  className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  size={17}
+                  className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                 />
               </a>
             </div>
 
-            {/* Editorial Quick Tags */}
-            <div className="mt-10 pt-6 border-t border-black/10 flex flex-wrap items-center gap-3 text-xs font-mono text-[#666666]">
-              <span className="px-2.5 py-1 bg-black/5 rounded-xs text-[13px]">#CINEMATIC_VFX</span>
-              <span className="px-2.5 py-1 bg-black/5 rounded-xs">#VIDEO_POST</span>
-              <span className="px-2.5 py-1 bg-black/5 rounded-xs text-[13px]">#MOTION_SYSTEMS</span>
-              <span className="px-2.5 py-1 bg-black/5 rounded-xs">#3D_ART</span>
+            {/* Clean Unboxed Discipline Metadata */}
+            <div className="mt-8 pt-5 border-t border-black/10 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs sm:text-sm font-mono text-[#555555]">
+              <span>VFX Compositing</span>
+              <span className="text-black/30" aria-hidden="true">·</span>
+              <span>Video Editing</span>
+              <span className="text-black/30" aria-hidden="true">·</span>
+              <span>Motion Design</span>
+              <span className="text-black/30" aria-hidden="true">·</span>
+              <span>3D &amp; Digital Art</span>
             </div>
           </div>
 
-          {/* RIGHT SIDE: Large Rounded Image Card with Orange Background */}
+          {/* RIGHT SIDE: Framed Showcase Card */}
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div
               id="hero-image-card"
@@ -134,23 +132,17 @@ export const Hero: React.FC<HeroProps> = ({ onExploreClick }) => {
                 transform: `perspective(1000px) rotateX(${cardTilt.x}deg) rotateY(${cardTilt.y}deg)`,
                 transition: 'transform 0.15s ease-out',
               }}
-              className="relative w-full max-w-[440px] aspect-[4/5] bg-[#F7A928] rounded-3xl sm:rounded-[32px] p-3 sm:p-4 shadow-2xl flex flex-col justify-between overflow-hidden group cursor-pointer border border-black/10"
+              className="relative w-full max-w-[420px] aspect-[4/5] bg-[#F7A928] rounded-3xl p-3.5 sm:p-4 shadow-2xl flex flex-col justify-between overflow-hidden group cursor-pointer border border-black/10"
               onClick={scrollToWork}
             >
-              {/* Inner Film Frame Graphic Accents */}
-              <div className="absolute top-4 left-4 z-20 flex items-center gap-2">
-                <span className="w-2.5 h-2.5 rounded-full bg-red-600 animate-pulse"></span>
-                <span className="font-mono text-[10px] tracking-widest uppercase font-bold text-black/80">
-                  REC ● 24FPS
-                </span>
-              </div>
-
-              <div className="absolute top-4 right-4 z-20 font-mono text-[10px] tracking-widest text-black/80 font-bold bg-white/70 backdrop-blur-xs px-2 py-0.5 rounded-xs">
-                PRORES 4K
+              {/* Top Minimal Frame Info */}
+              <div className="flex items-center justify-between px-1.5 pb-2.5 font-mono text-[11px] font-bold tracking-wider uppercase text-black/80">
+                <span>24FPS · CINEMA</span>
+                <span>4K MASTER</span>
               </div>
 
               {/* Central Photographic Visual */}
-              <div className="relative w-full h-[82%] rounded-2xl sm:rounded-[24px] overflow-hidden bg-black mt-6">
+              <div className="relative w-full flex-1 rounded-2xl overflow-hidden bg-black">
                 <img
                   id="hero-card-img"
                   src="https://i.ibb.co/0jdjh24J/Chat-GPT-Image-Sep-17-2026-02-16-34-AM.png"
@@ -162,11 +154,11 @@ export const Hero: React.FC<HeroProps> = ({ onExploreClick }) => {
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="eager"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none"></div>
-                
-                {/* Viewfinder Crosshairs */}
-                <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-40">
-                  <div className="w-12 h-12 border border-white/60 relative">
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent pointer-events-none" />
+
+                {/* Viewfinder Crosshair */}
+                <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-35">
+                  <div className="w-11 h-11 border border-white/60 relative">
                     <div className="absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-0.5 bg-white"></div>
                     <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2 h-0.5 bg-white"></div>
                     <div className="absolute top-1/2 -left-1 -translate-y-1/2 w-0.5 h-2 bg-white"></div>
@@ -178,36 +170,35 @@ export const Hero: React.FC<HeroProps> = ({ onExploreClick }) => {
                 <div className="absolute bottom-4 left-4 right-4 text-white z-10">
                   <div
                     id="hero-card-eyebrow"
-                    className="font-mono text-[10px] text-[#F7A928] uppercase tracking-wider mb-0.5"
+                    className="font-mono text-[10px] text-[#F7A928] uppercase tracking-widest mb-1"
                   >
-                    BEHIND THE FRAME
+                    Behind The Frame
                   </div>
                   <h3
                     id="hero-card-title"
-                    className="font-display font-bold text-lg sm:text-xl uppercase tracking-tight"
+                    className="font-display font-bold text-base sm:text-lg leading-snug uppercase tracking-tight"
                   >
-                    I turn raw ideas into visual experiences.
+                    Turning raw ideas into visual experiences.
                   </h3>
                 </div>
               </div>
 
-              {/* Bottom Card Footer with Circular Arrow */}
-              <div className="flex items-center justify-between px-2 pt-2">
-                <div className="flex flex-col">
+              {/* Bottom Card Footer */}
+              <div className="flex items-center justify-between gap-3 px-1.5 pt-3">
+                <div className="flex flex-col min-w-0">
                   <span
                     id="hero-card-author-name"
-                    className="font-display font-extrabold text-[18px] leading-[43px] uppercase tracking-wider text-black"
+                    className="font-display font-extrabold text-sm sm:text-base leading-tight uppercase tracking-wider text-black truncate"
                   >
                     ROHAN KSHIRSAGAR
                   </span>
-                  <span className="font-mono text-[10px] text-black/70">
-                    CLICK TO DISCOVER WORK
+                  <span className="font-mono text-[10px] tracking-wider uppercase text-black/70 mt-0.5">
+                    Explore Selected Work
                   </span>
                 </div>
-                
-                {/* Circular Arrow Button */}
-                <div className="w-10 h-10 rounded-full bg-black text-[#F7A928] flex items-center justify-center transition-transform duration-300 group-hover:rotate-45 group-hover:bg-white group-hover:text-black shadow-md">
-                  <ArrowUpRight size={20} />
+
+                <div className="w-10 h-10 rounded-full bg-black text-[#F7A928] flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:rotate-45 group-hover:bg-white group-hover:text-black shadow-md">
+                  <ArrowUpRight size={18} />
                 </div>
               </div>
             </div>
@@ -215,23 +206,23 @@ export const Hero: React.FC<HeroProps> = ({ onExploreClick }) => {
         </div>
       </div>
 
-      {/* Bottom Hero Indicator & Timecode strip */}
-      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 md:px-12 w-full z-10 mt-8 pt-4 border-t border-black/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#555555]">
-        <div className="flex items-center gap-6">
-          <span>LOC: MUMBAI / REMOTE</span>
-          <span className="hidden md:inline-block">TIMECODE: 00:00:24:16</span>
-          <span className="hidden sm:inline-block">ISO: 400 // SHUTTER: 180°</span>
+      {/* Bottom Hero Footer Strip */}
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 md:px-12 w-full z-10 mt-10 pt-4 border-t border-black/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-mono text-[#555555]">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <span>Mumbai · Remote Worldwide</span>
+          <span className="hidden sm:inline text-black/30" aria-hidden="true">|</span>
+          <span className="hidden sm:inline">Film · VFX · Motion · Design</span>
         </div>
 
         <button
           type="button"
           onClick={onExploreClick || scrollToWork}
-          className="inline-flex items-center gap-2 font-bold tracking-widest text-black hover:text-[#F7A928] transition-colors focus:outline-hidden group"
+          className="inline-flex items-center gap-2 font-bold tracking-widest uppercase text-black hover:text-[#F7A928] transition-colors focus:outline-hidden group cursor-pointer whitespace-nowrap"
         >
-          <span>SCROLL TO EXPLORE</span>
+          <span>Scroll To Explore</span>
           <ArrowDown
-            size={16}
-            className="animate-bounce group-hover:text-[#F7A928]"
+            size={15}
+            className="transition-transform group-hover:translate-y-0.5 group-hover:text-[#F7A928]"
           />
         </button>
       </div>

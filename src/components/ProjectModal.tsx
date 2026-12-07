@@ -268,16 +268,16 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({
     : 'WEB PROJECTS';
 
   const categorySubtitle = isShortAdFilm
-    ? 'COMMERCIAL PACING // BRAND HOOK // PRODUCT SPOTS // TVC'
+    ? 'Commercial Pacing · Brand Hook · Product Spots · TVC'
     : isGraphicDesign
-    ? 'CHARACTER DESIGN // PRODUCT PACKAGING // PROPS CONCEPT // EDITORIAL'
+    ? 'Character Design · Packaging · Props · Editorial'
     : project?.category === '3D'
-    ? 'BLENDER // CYCLES // HARD-SURFACE & PROCEDURAL'
+    ? 'Blender · Cycles · Hard-Surface & Procedural'
     : project?.category === 'VFX'
-    ? 'AFTER EFFECTS // NUKE // COMPOSITING'
+    ? 'After Effects · Nuke · Compositing'
     : project?.category === 'MOTION'
-    ? 'AFTER EFFECTS // CINEMA 4D // KINETIC DYNAMICS'
-    : 'REACT // TAILWIND // INTERACTIVE EXPERIENCE';
+    ? 'After Effects · Cinema 4D · Kinetic Motion'
+    : 'React · Tailwind · Interactive Experience';
 
   // Category-only filter mode: default to true so clicking into a category shows ONLY that category's projects
   const [categoryOnlyMode, setCategoryOnlyMode] = useState<boolean>(true);
@@ -342,11 +342,11 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({
         
         {/* Modal Top Bar */}
         <div className="sticky top-0 z-30 bg-[#0d0d0d]/95 backdrop-blur-md px-6 py-4 border-b border-white/10 flex items-center justify-between">
-          <div className="flex items-center gap-3 font-mono text-xs text-white/70">
-            <span className="text-[#F7A928] font-bold">PROJECT {project.number}</span>
-            <span>//</span>
-            <span className="uppercase text-white">{project.categoryDisplay}</span>
-            <span className="hidden sm:inline text-white/40">// {project.year}</span>
+          <div className="flex items-center gap-2 font-mono text-xs text-white/70 min-w-0">
+            <span className="text-[#F7A928] font-bold shrink-0 tabular-nums">Project {project.number}</span>
+            <span className="text-white/30" aria-hidden="true">·</span>
+            <span className="uppercase text-white truncate">{project.categoryDisplay}</span>
+            <span className="hidden sm:inline text-white/40 shrink-0 tabular-nums">· {project.year}</span>
           </div>
 
           <div className="flex items-center gap-3">
@@ -409,7 +409,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({
 
             <h2
               id="modal-project-title"
-              className="font-display font-black text-3xl sm:text-5xl md:text-6xl uppercase tracking-tight text-white mb-4"
+              className="font-display font-black text-3xl sm:text-4xl md:text-5xl uppercase tracking-tight leading-tight text-white mb-4"
             >
               {project.title}
             </h2>
@@ -516,8 +516,8 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({
                 </span>
               </div>
               <div className="flex justify-between items-end font-mono text-[9px] text-white/60">
-                <span className="bg-black/60 backdrop-blur-xs px-1.5 py-0.5 rounded-xs">RATIO // {project.aspectRatio === 'tall' || project.aspectRatio === 'portrait' ? '9:16' : '16:9'}</span>
-                <span className="bg-black/60 backdrop-blur-xs px-1.5 py-0.5 rounded-xs text-[#F7A928]">KODAK 500T</span>
+                <span className="bg-black/60 backdrop-blur-xs px-1.5 py-0.5 rounded-xs">Ratio · {project.aspectRatio === 'tall' || project.aspectRatio === 'portrait' ? '9:16' : '16:9'}</span>
+                <span className="bg-black/60 backdrop-blur-xs px-1.5 py-0.5 rounded-xs text-[#F7A928]">Master Grade</span>
               </div>
             </div>
 
@@ -614,7 +614,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({
                     REPLACE VIDEO / MEDIA SOURCE
                   </span>
                   <span className="font-mono text-[10px] text-white/50">
-                    // ACCEPTS SAVEDLY, JUMPSHARE &amp; DIRECT MP4
+                    Accepts Savedly, Jumpshare &amp; direct MP4
                   </span>
                 </div>
                 <button
@@ -875,8 +875,8 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({
                   )}
                   <h3 className="font-display font-bold text-lg uppercase tracking-wider text-white">
                     {isGraphicDesign
-                      ? 'GRAPHIC DESIGN GALLERY // CHARACTER, PRODUCT & PROPS'
-                      : 'PROJECT STILLS & PASSES'}
+                      ? 'Graphic Design Gallery'
+                      : 'Project Stills & Passes'}
                   </h3>
                 </div>
                 {isGraphicDesign && (
@@ -922,8 +922,8 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({
                         {label}
                       </div>
                       <div className="absolute bottom-2 left-2 right-2 p-2 bg-gradient-to-t from-black/90 via-black/40 to-transparent rounded-b-lg opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-between text-[11px] font-mono text-white">
-                        <span>ASSET // 0{gIdx + 1}</span>
-                        <span className="text-[#F7A928] font-bold">INSPECT WORK ↗</span>
+                        <span>Asset 0{gIdx + 1}</span>
+                        <span className="text-[#F7A928] font-bold">Inspect ↗</span>
                       </div>
                     </div>
                   );
@@ -938,7 +938,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({
               <div className="flex items-center gap-2">
                 <PenTool size={18} className="text-[#F7A928]" />
                 <h3 className="font-display font-bold text-lg uppercase tracking-wider text-white">
-                  GRAPHIC DESIGN DISCIPLINES // CHARACTER &amp; PRODUCT DESIGN
+                  Design Disciplines
                 </h3>
               </div>
 
